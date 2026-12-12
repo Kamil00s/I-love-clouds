@@ -1,0 +1,321 @@
+{
+ "results": {
+  "dinov2_s": {
+   "macro_f1": 0.8979,
+   "acc": 0.9124,
+   "C": 1.0,
+   "per_class_f1": {
+    "Clear sky": 0.955,
+    "Cumulonimbus / Nimbostratus": 0.901,
+    "Cumulus": 0.857,
+    "Stratocumulus / Altostratus": 0.919,
+    "Stratus": 0.902,
+    "Cirrostratus / Cirrus": 0.921,
+    "Altocumulus / Cirrocumulus": 0.829
+   },
+   "confusion": [
+    [
+     214,
+     0,
+     1,
+     0,
+     0,
+     8,
+     0
+    ],
+    [
+     0,
+     59,
+     0,
+     2,
+     3,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     105,
+     7,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     1,
+     16,
+     439,
+     22,
+     3,
+     10
+    ],
+    [
+     0,
+     7,
+     0,
+     10,
+     199,
+     0,
+     0
+    ],
+    [
+     8,
+     0,
+     5,
+     0,
+     1,
+     193,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     6,
+     0,
+     3,
+     51
+    ]
+   ]
+  },
+  "dinov2_b": {
+   "macro_f1": 0.9159,
+   "acc": 0.9276,
+   "C": 0.1,
+   "per_class_f1": {
+    "Clear sky": 0.951,
+    "Cumulonimbus / Nimbostratus": 0.924,
+    "Cumulus": 0.867,
+    "Stratocumulus / Altostratus": 0.94,
+    "Stratus": 0.921,
+    "Cirrostratus / Cirrus": 0.934,
+    "Altocumulus / Cirrocumulus": 0.873
+   },
+   "confusion": [
+    [
+     215,
+     0,
+     3,
+     0,
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     61,
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     108,
+     2,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     0,
+     15,
+     446,
+     20,
+     0,
+     10
+    ],
+    [
+     0,
+     7,
+     0,
+     5,
+     204,
+     0,
+     0
+    ],
+    [
+     10,
+     0,
+     5,
+     1,
+     0,
+     192,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     4,
+     0,
+     1,
+     55
+    ]
+   ]
+  },
+  "convnext_t": {
+   "macro_f1": 0.9024,
+   "acc": 0.9138,
+   "C": 0.1,
+   "per_class_f1": {
+    "Clear sky": 0.937,
+    "Cumulonimbus / Nimbostratus": 0.93,
+    "Cumulus": 0.852,
+    "Stratocumulus / Altostratus": 0.927,
+    "Stratus": 0.923,
+    "Cirrostratus / Cirrus": 0.9,
+    "Altocumulus / Cirrocumulus": 0.848
+   },
+   "confusion": [
+    [
+     214,
+     0,
+     1,
+     0,
+     0,
+     8,
+     0
+    ],
+    [
+     0,
+     60,
+     0,
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     5,
+     0,
+     104,
+     6,
+     0,
+     3,
+     0
+    ],
+    [
+     0,
+     1,
+     15,
+     444,
+     18,
+     3,
+     10
+    ],
+    [
+     0,
+     4,
+     0,
+     9,
+     203,
+     0,
+     0
+    ],
+    [
+     15,
+     0,
+     6,
+     2,
+     0,
+     184,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     5,
+     0,
+     2,
+     53
+    ]
+   ]
+  },
+  "all": {
+   "macro_f1": 0.9167,
+   "acc": 0.9298,
+   "C": 0.01,
+   "per_class_f1": {
+    "Clear sky": 0.962,
+    "Cumulonimbus / Nimbostratus": 0.924,
+    "Cumulus": 0.882,
+    "Stratocumulus / Altostratus": 0.938,
+    "Stratus": 0.921,
+    "Cirrostratus / Cirrus": 0.939,
+    "Altocumulus / Cirrocumulus": 0.85
+   },
+   "confusion": [
+    [
+     218,
+     0,
+     1,
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     61,
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     3,
+     0,
+     108,
+     3,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     1,
+     14,
+     446,
+     20,
+     0,
+     10
+    ],
+    [
+     0,
+     6,
+     0,
+     6,
+     204,
+     0,
+     0
+    ],
+    [
+     9,
+     0,
+     4,
+     0,
+     0,
+     193,
+     3
+    ],
+    [
+     0,
+     0,
+     0,
+     5,
+     0,
+     1,
+     54
+    ]
+   ]
+  }
+ },
+ "best": "all"
+}
