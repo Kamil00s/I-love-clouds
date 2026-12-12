@@ -234,3 +234,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated sky images and metadata
+/data/processed/
+
+# Local archive and duplicate extraction from the starter notebook
+/skyclass-dataset.zip
+/images/
+/manifest.csv
+/classes.json
