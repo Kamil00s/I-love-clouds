@@ -166,6 +166,7 @@ activemq-data/
 .env
 .envrc
 .venv
+/cloud-model/
 env/
 venv/
 ENV/
