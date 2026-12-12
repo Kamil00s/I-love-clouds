@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SkyClass · Team 19 · best model (97.72%)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-0: #f7f7f5; --surface-1: #ffffff; --border: #e3e3e0;
+  --text-primary: #191919; --text-secondary: #666666; --grid: #ececec;
+  --series-1: #257de0; --series-2: #f47230; --muted: #b9b9b9;
+  --seq-0: #f3f7fc; --seq-1: #cce3fd; --seq-2: #9dc8f7; --seq-3: #519ced; --seq-4: #2370cd; --seq-5: #0e3d7e;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2a2a2a;
+    --series-1: #338ced; --series-2: #e76624; --muted: #555555;
+    --seq-0: #1e2530; --seq-1: #0e3d7e; --seq-2: #1757ac; --seq-3: #2370cd; --seq-4: #519ced; --seq-5: #b6d5f8;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.viz-root { background: var(--surface-0); color: var(--text-primary); font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 28px; min-height: 100vh; }
+h1 { font-size: 22px; margin: 0 0 4px; font-weight: 650; }
+h2 { font-size: 15px; margin: 0 0 2px; font-weight: 600; }
+.sub { color: var(--text-secondary); margin: 0 0 14px; font-size: 13px; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 1240px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px; position: relative; }
+.wide { grid-column: 1 / -1; }
+@media (max-width: 980px) { .grid { grid-template-columns: 1fr; } .flow { grid-template-columns: 1fr; } .arrow { transform: rotate(90deg); justify-self: center; } }
+.tiles { display: flex; gap: 28px; flex-wrap: wrap; }
+.tile .v { font-size: 34px; font-weight: 650; letter-spacing: -0.5px; }
+.tile .l { color: var(--text-secondary); font-size: 12.5px; }
+svg text { fill: var(--text-secondary); font-size: 11px; }
+svg .ink { fill: var(--text-primary); }
+.legend { display: flex; gap: 16px; font-size: 12.5px; color: var(--text-secondary); margin-bottom: 6px; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border); border-radius: 6px; padding: 6px 9px; font-size: 12px; box-shadow: 0 2px 10px rgba(0,0,0,.12); opacity: 0; transition: opacity .08s; z-index: 10; white-space: nowrap; }
+.note { color: var(--text-secondary); font-size: 12px; margin-top: 8px; }
+.flow { display: grid; grid-template-columns: 1.35fr auto 0.9fr auto 1fr; gap: 10px; align-items: center; }
+.box { border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font-size: 12.5px; background: var(--surface-0); }
+.box b { display: block; font-size: 13px; margin-bottom: 4px; }
+.box ul { margin: 0; padding-left: 16px; color: var(--text-secondary); }
+.arrow { color: var(--text-secondary); font-size: 20px; }
+.ex { display: grid; grid-template-columns: 150px repeat(4, 1fr); gap: 6px 8px; align-items: center; }
+.ex img { width: 100%; max-width: 120px; aspect-ratio: 1; border-radius: 50%; display: block; }
+.ex .cls { font-size: 12.5px; }
+.ex .cls span { display: block; color: var(--text-secondary); font-size: 11.5px; }
+table.data { border-collapse: collapse; font-size: 12px; margin-top: 8px; }
+table.data td, table.data th { border-bottom: 1px solid var(--border); padding: 3px 8px; text-align: right; }
+table.data th:first-child, table.data td:first-child { text-align: left; }
+details { margin-top: 8px; font-size: 12.5px; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<div class="viz-root">
+  <h1>SkyClass · Team 19 · our best model</h1>
+  <p class="sub">All-sky cloud classification into 7 classes · validation leaderboard (175 images, Macro-F1) · TU Berlin ML Hackathon, 12 Dec 2026</p>
+
+  <div class="grid">
+    <div class="card wide">
+      <div class="tiles" id="tiles"></div>
+    </div>
+
+    <div class="card wide">
+      <h2>How we got to 97.72%</h2>
+      <p class="sub">Every team upload (gray) and the best score so far (blue). Validation set: 175 images, one image ≈ 0.6 points.</p>
+      <div class="legend"><span><span class="sw" style="background:var(--series-1)"></span>Best so far</span><span><span class="sw" style="background:var(--muted)"></span>Single upload</span></div>
+      <svg id="progress" width="100%" height="300"></svg>
+      <p class="note">Three early uploads below 80% are not drawn (58.1%, 3.6% and 65.9%). Hover for details.</p>
+    </div>
+
+    <div class="card wide">
+      <h2>What the best model is</h2>
+      <p class="sub">Recipe from <code>submissions/README.md</code> (Sami, sami/experiments), built on the team's shared models</p>
+      <div class="flow">
+        <div class="box"><b>11 models vote</b>
+          <ul>
+            <li>DINOv2-S probes: RGB 448, RGB 224, contrast 224</li>
+            <li>DINOv2-B probes 448: RGB, contrast</li>
+            <li>ConvNeXt-S per colour filter: RGB, contrast, blue/red (384 px)</li>
+            <li>ConvNeXt-S RGB 448 (seed 1), Swin-T 448</li>
+            <li>Fine-tuned DINOv2-B (Selina, runs/ft_dinov2b)</li>
+          </ul></div>
+        <div class="arrow">→</div>
+        <div class="box"><b>Average the probabilities</b>Each model gives 7 class probabilities; the mean decides.</div>
+        <div class="arrow">→</div>
+        <div class="box"><b>Close call? Ask a specialist</b>If the top two classes are within 0.28, the first confident model decides: blue/red CNN → ViT-B probe → RGB CNN.</div>
+      </div>
+      <p class="note">The close-call rule was chosen with the validation leaderboard, so the hidden test score may be lower.</p>
+    </div>
+
+    <div class="card">
+      <h2>Predictions per cloud class</h2>
+      <p class="sub">Share of the 352 validation + test images per predicted class, next to the share in the training data</p>
+      <div class="legend"><span><span class="sw" style="background:var(--series-1)"></span>Training labels (1,381)</span><span><span class="sw" style="background:var(--series-2)"></span>Best model predictions (352)</span></div>
+      <svg id="classes" width="100%" height="280"></svg>
+      <details><summary>Table</summary><table class="data" id="classTable"></table></details>
+    </div>
+
+    <div class="card">
+      <h2>Agreement with our principled ensemble</h2>
+      <p class="sub">Best model (rows) vs. the ensemble whose weights were picked on our own leak-free folds (columns, 96.75%)</p>
+      <svg id="heat" width="100%" height="300"></svg>
+      <p class="note" id="heatNote"></p>
+    </div>
+
+    <div class="card wide">
+      <h2>What the model sees</h2>
+      <p class="sub">Four unlabeled test photos per class where both models agree. The fisheye covers the whole sky; the sun and horizon sit at the edge.</p>
+      <div class="ex" id="examples"></div>
+    </div>
+  </div>
+  <div class="tip" id="tip"></div>
+</div>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const tip = document.getElementById("tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.opacity = 1; moveTip(e); }
+function moveTip(e) { const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8); tip.style.left = x + "px"; tip.style.top = (e.clientY + 14) + "px"; }
+function hideTip() { tip.style.opacity = 0; }
+function el(tag, attrs, parent) { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; }
+function txt(parent, x, y, s, attrs = {}) { const t = el("text", Object.assign({ x, y }, attrs), parent); t.textContent = s; return t; }
+const css = v => getComputedStyle(document.querySelector(".viz-root")).getPropertyValue(v).trim();
+
+fetch("data.json").then(r => r.json()).then(D => {
+  // ---- tiles
+  const best = Math.max(...D.history.map(h => h[2]));
+  const tiles = [[best.toFixed(2) + "%", "best validation Macro-F1"], [D.history.length, "team uploads"],
+                 ["58.1% → " + best.toFixed(2) + "%", "first to best upload"], ["11", "models in the final vote"],
+                 [(100 * D.agree / D.n).toFixed(1) + "%", "agreement with our leak-free ensemble"]];
+  document.getElementById("tiles").innerHTML = tiles.map(t => `<div class="tile"><div class="v">${t[0]}</div><div class="l">${t[1]}</div></div>`).join("");
+
+  // ---- progress chart
+  (function () {
+    const svg = document.getElementById("progress"); const W = svg.clientWidth, H = 300, m = { l: 44, r: 90, t: 12, b: 28 };
+    const pts = D.history.filter(h => h[2] >= 80);
+    const toMin = s => { const [h, mm] = s.split(":").map(Number); return h * 60 + mm; };
+    const t0 = toMin(D.history[0][1]), t1 = toMin(D.history[D.history.length - 1][1]);
+    const X = t => m.l + (toMin(t) - t0) / (t1 - t0) * (W - m.l - m.r), Y = v => m.t + (100 - v) / 20 * (H - m.t - m.b);
+    for (let v = 80; v <= 100; v += 5) { el("line", { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: css("--grid") }, svg); txt(svg, m.l - 8, Y(v) + 4, v + "%", { "text-anchor": "end" }); }
+    for (let t = Math.ceil(t0 / 30) * 30; t <= t1; t += 30) { const s = String(Math.floor(t / 60)).padStart(2, "0") + ":" + String(t % 60).padStart(2, "0"); txt(svg, X(s), H - 8, s, { "text-anchor": "middle" }); }
+    // running best (step)
+    let run = -1, d = "", bestPts = [];
+    D.history.forEach(h => { if (h[2] > run) { run = h[2]; bestPts.push(h); } });
+    bestPts.forEach((h, i) => { const x = X(h[1]), y = Y(Math.max(h[2], 80)); d += i ? `H${x}V${y}` : `M${x},${y}`; });
+    d += `H${W - m.r}`;
+    pts.forEach(h => { const c = el("circle", { cx: X(h[1]), cy: Y(h[2]), r: 4, fill: css("--muted"), stroke: css("--surface-1"), "stroke-width": 2 }, svg);
+      const hit = el("circle", { cx: X(h[1]), cy: Y(h[2]), r: 9, fill: "transparent" }, svg);
+      hit.addEventListener("mousemove", e => showTip(e, `<b>Upload #${h[0]}</b> · ${h[1]}<br>${h[2].toFixed(2)}% Macro-F1`)); hit.addEventListener("mouseleave", hideTip); });
+    el("path", { d, fill: "none", stroke: css("--series-1"), "stroke-width": 2 }, svg);
+    const marks = { 10: "v1: baseline + DINOv2", 27: "+ colour views", 62: "97.72% recipe" };
+    bestPts.forEach(h => { if (h[2] < 80) return; el("circle", { cx: X(h[1]), cy: Y(h[2]), r: 4, fill: css("--series-1"), stroke: css("--surface-1"), "stroke-width": 2 }, svg); });
+    Object.entries(marks).forEach(([n, label]) => { const h = D.history.find(x => x[0] == n); if (!h) return; txt(svg, X(h[1]) - 4, Y(h[2]) - 10, label, { "text-anchor": "end", class: "ink" }); });
+    txt(svg, W - m.r + 6, Y(best) + 4, best.toFixed(2) + "%", { class: "ink", "font-weight": 600 });
+  })();
+
+  // ---- class shares
+  (function () {
+    const svg = document.getElementById("classes"); const W = svg.clientWidth, H = 280, m = { l: 36, r: 8, t: 10, b: 30 };
+    const tr = D.train.map(c => 100 * c / D.train.reduce((a, b) => a + b)), pr = D.pred.map(c => 100 * c / D.n);
+    const max = 40, Y = v => m.t + (max - v) / max * (H - m.t - m.b), bw = (W - m.l - m.r) / 7;
+    for (let v = 0; v <= max; v += 10) { el("line", { x1: m.l, x2: W - m.r, y1: Y(v), y2: Y(v), stroke: css("--grid") }, svg); txt(svg, m.l - 6, Y(v) + 4, v + "%", { "text-anchor": "end" }); }
+    D.short.forEach((s, i) => {
+      const x0 = m.l + i * bw + bw * 0.16, w = bw * 0.32;
+      [[tr[i], "--series-1", "training", D.train[i]], [pr[i], "--series-2", "predicted", D.pred[i]]].forEach(([v, col, what, n], j) => {
+        const x = x0 + j * (w + 2), y = Y(v), h = Y(0) - y, r = Math.min(4, h);
+        const p = el("path", { d: `M${x},${Y(0)}V${y + r}Q${x},${y} ${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${Y(0)}Z`, fill: css(col) }, svg);
+        const hit = el("rect", { x: x - 2, y: m.t, width: w + 4, height: Y(0) - m.t, fill: "transparent" }, svg);
+        hit.addEventListener("mousemove", e => showTip(e, `<b>${D.classes[i]}</b><br>${what}: ${v.toFixed(1)}% (${n} images)`)); hit.addEventListener("mouseleave", hideTip);
+      });
+      txt(svg, m.l + i * bw + bw / 2, H - 10, s, { "text-anchor": "middle" });
+    });
+    document.getElementById("classTable").innerHTML = "<tr><th>Class</th><th>Training</th><th>Predicted</th></tr>" +
+      D.classes.map((c, i) => `<tr><td>${c}</td><td>${D.train[i]} (${tr[i].toFixed(1)}%)</td><td>${D.pred[i]} (${pr[i].toFixed(1)}%)</td></tr>`).join("");
+  })();
+
+  // ---- agreement heatmap
+  (function () {
+    const svg = document.getElementById("heat"); const W = svg.clientWidth, H = 300, m = { l: 52, r: 8, t: 8, b: 40 };
+    const cs = Math.min((W - m.l - m.r) / 7, (H - m.t - m.b) / 7), M = D.agreeMatrix, max = Math.max(...M.flat());
+    const steps = ["--seq-0", "--seq-1", "--seq-2", "--seq-3", "--seq-4", "--seq-5"];
+    const col = v => v === 0 ? css("--seq-0") : css(steps[Math.min(5, 1 + Math.floor(Math.sqrt(v / max) * 4.999))]);
+    M.forEach((row, i) => row.forEach((v, j) => {
+      const x = m.l + j * cs, y = m.t + i * cs;
+      el("rect", { x: x + 1, y: y + 1, width: cs - 2, height: cs - 2, rx: 3, fill: col(v) }, svg);
+      if (v) { const dark = Math.sqrt(v / max) > 0.55; txt(svg, x + cs / 2, y + cs / 2 + 4, v, { "text-anchor": "middle", style: `fill:${dark ? "#ffffff" : css("--text-primary")}` }); }
+      const hit = el("rect", { x, y, width: cs, height: cs, fill: "transparent" }, svg);
+      hit.addEventListener("mousemove", e => showTip(e, `Best model: <b>${D.classes[i]}</b><br>Our ensemble: <b>${D.classes[j]}</b><br>${v} image${v === 1 ? "" : "s"}`)); hit.addEventListener("mouseleave", hideTip);
+    }));
+    D.short.forEach((s, i) => { txt(svg, m.l - 6, m.t + i * cs + cs / 2 + 4, s, { "text-anchor": "end" }); txt(svg, m.l + i * cs + cs / 2, m.t + 7 * cs + 14, s, { "text-anchor": "middle" }); });
+    txt(svg, m.l + 3.5 * cs, m.t + 7 * cs + 32, "our ensemble (96.75%)", { "text-anchor": "middle" });
+    const off = []; M.forEach((r, i) => r.forEach((v, j) => { if (i !== j && v) off.push([v, D.short[i], D.short[j]]); }));
+    off.sort((a, b) => b[0] - a[0]);
+    document.getElementById("heatNote").textContent = `The two agree on ${D.agree} of ${D.n} images (${(100 * D.agree / D.n).toFixed(1)}%). Disagreements: ` +
+      off.map(o => `${o[0]}× ${o[1]} vs ${o[2]}`).join(", ") + ".";
+  })();
+
+  // ---- examples (photos are not in the repo: the card hides itself without them)
+  if (!D.examples) { document.getElementById("examples").closest(".card").remove(); return; }
+  document.getElementById("examples").innerHTML = D.classes.map((c, i) => `<div class="cls">${c}<span>${D.pred[i]} predicted</span></div>` +
+    (D.examples[i] || []).map(id => `<img src="thumbs/${id}.jpg" alt="${c}, ${id}" title="${id}">`).join("")).join("");
+});
+</script>
+</body>
+</html>
