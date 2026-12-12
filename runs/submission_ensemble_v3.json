@@ -1,0 +1,16 @@
+{
+ "members": [
+  "baseline",
+  "ft_convnext_s",
+  "ft_dinov2b",
+  "views"
+ ],
+ "weights": [
+  2,
+  1,
+  2,
+  1
+ ],
+ "oof_score": 93.9,
+ "v1_score": 93.69
+}
