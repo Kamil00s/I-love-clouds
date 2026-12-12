@@ -19,7 +19,8 @@ from sklearn.metrics import f1_score
 import baseline.ensemble_all as E
 
 SINGLES = {"Selina": "team_ft_vitb448", "CNN-RGB": "convnext_small_384_rgb_s0", "CNN-Kontrast": "convnext_small_384_kontrast_s0",
-           "CNN-Blaurot": "convnext_small_384_blaurot_s0", "Swin-T": "swin_tiny_patch4_window7_224_448_s0", "CNN-448": "convnext_small_448_j15_s1"}
+           "CNN-Blaurot": "convnext_small_384_blaurot_s0", "Swin-T": "swin_tiny_patch4_window7_224_448_s0", "CNN-448": "convnext_small_448_j15_s1",
+           "ViTB-RGB": "dinov2_vitb448_rgb_probe", "DINO448": "dino448_rgb"}
 THRESHOLDS = (0.18, 0.2, 0.22, 0.25, 0.28, 0.3)
 
 
