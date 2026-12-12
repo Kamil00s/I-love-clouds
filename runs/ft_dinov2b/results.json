@@ -1,0 +1,78 @@
+{
+ "acc": 0.924,
+ "macro_f1": 0.9017,
+ "per_class_f1": {
+  "Clear sky": 0.96,
+  "Cumulonimbus / Nimbostratus": 0.847,
+  "Cumulus": 0.901,
+  "Stratocumulus / Altostratus": 0.945,
+  "Stratus": 0.912,
+  "Cirrostratus / Cirrus": 0.917,
+  "Altocumulus / Cirrocumulus": 0.831
+ },
+ "confusion": [
+  [
+   215,
+   0,
+   2,
+   0,
+   0,
+   6,
+   0
+  ],
+  [
+   0,
+   58,
+   0,
+   0,
+   6,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   109,
+   4,
+   0,
+   4,
+   0
+  ],
+  [
+   0,
+   3,
+   8,
+   456,
+   12,
+   1,
+   11
+  ],
+  [
+   0,
+   12,
+   0,
+   8,
+   196,
+   0,
+   0
+  ],
+  [
+   9,
+   0,
+   5,
+   2,
+   0,
+   188,
+   5
+  ],
+  [
+   0,
+   0,
+   0,
+   4,
+   0,
+   2,
+   54
+  ]
+ ]
+}

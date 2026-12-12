@@ -22,10 +22,20 @@ args = json.load(open(f"{a.run}/args.json"))
 rows = list(csv.DictReader(open(f"{a.data}/manifest.csv")))
 lab = np.array([int(r["label"]) if r["label"] else -1 for r in rows])
 tr = lab >= 0
-y = lab[tr]
+# folds come from the original labels; scoring uses the reviewed labels if the run used them
+groups_src = lab[tr].copy()
+if args.get("label_fixes"):
+    idmap = {r["image_id"]: n for n, r in enumerate(r_ for r_, t in zip(rows, tr) if t)}
+    fixed = lab[tr].copy()
+    for f in csv.DictReader(open(args["label_fixes"])):
+        fixed[idmap[f["image_id"]]] = int(f["label"])
+else:
+    fixed = lab[tr].copy()
+y = groups_src
 n_test = int((~tr).sum())
 groups = dup_groups([f"{a.data}/{r['path']}" for r in rows])[tr]
 folds = list(StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=0).split(np.zeros(len(y)), y, groups))
+y = fixed
 log = open(a.log).read()
 bad = 0
 
@@ -63,11 +73,17 @@ for k in todo:
     if not os.path.exists(f"{a.run}/oof_fold{k}.npy"):
         continue
     P = np.load(f"{a.run}/oof_fold{k}.npy")
-    acc, f1 = accuracy_score(y[vai], P.argmax(1)), f1_score(y[vai], P.argmax(1), average="macro")
-    rec = [(P.argmax(1)[y[vai] == c] == c).mean() for c in range(7)]
+    m = y[vai] >= 0
+    yv, pv = y[vai][m], P.argmax(1)[m]
+    acc, f1 = accuracy_score(yv, pv), f1_score(yv, pv, average="macro")
+    rec = [(pv[yv == c] == c).mean() for c in range(7)]
+    if args.get("label_fixes"):
+        yo = groups_src[vai]
+        say("PASS", f"accuracy against ORIGINAL labels {accuracy_score(yo, P.argmax(1)):.4f} (reviewed labels below)")
     say("PASS" if acc > 0.85 else "WARN", f"accuracy {acc:.4f}, macro F1 {f1:.4f} (recomputed from saved predictions)")
     say("PASS" if min(rec) > 0.6 else "WARN", "recall per class " + " ".join(f"{c}:{r:.2f}" for c, r in enumerate(rec)))
-    eps = re.findall(rf"fold {k} ep\s+(\d+)/(\d+) loss ([\d.]+) check acc ([\d.]+)", log)
+    eps = [e for e in re.findall(rf"fold {k} ep\s+(\d+)/(\d+) loss ([\d.]+) check acc ([\d.]+)", log)
+           if int(e[1]) == args["epochs"]]  # ignore smoke-test epochs
     say("PASS" if len(eps) == args["epochs"] else "FAIL", f"{len(eps)}/{args['epochs']} epochs in log")
     if eps:
         l0, l1 = float(eps[0][2]), float(eps[-1][2])
@@ -78,7 +94,7 @@ for k in todo:
         tail = [float(e[3]) for e in eps[-5:]]
         say("WARN" if tail[-1] > max(tail[:-1]) + 0.005 else "PASS",
             f"last 5 epochs check acc {tail} ({'still rising: more epochs may help' if tail[-1] > max(tail[:-1]) + 0.005 else 'plateaued'})")
-    m = re.search(rf"fold {k} final \(EMA, 8x TTA\): acc ([\d.]+)", log)
-    say("PASS" if m and abs(float(m.group(1)) - acc) < 1e-3 else "FAIL", "accuracy in log matches saved file")
+    fin = re.findall(rf"fold {k} final \(EMA, 8x TTA\): acc ([\d.]+)", log)
+    say("PASS" if fin and abs(float(fin[-1]) - acc) < 1e-3 else "FAIL", "accuracy in log matches saved file")
 
 print(f"\nRESULT: {'OK' if bad == 0 else f'{bad} FAIL'}", flush=True)

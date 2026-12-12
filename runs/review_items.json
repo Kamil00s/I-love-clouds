@@ -1,0 +1,7537 @@
+{
+ "classes": [
+  "Clear sky",
+  "Cumulonimbus / Nimbostratus",
+  "Cumulus",
+  "Stratocumulus / Altostratus",
+  "Stratus",
+  "Cirrostratus / Cirrus",
+  "Altocumulus / Cirrocumulus"
+ ],
+ "items": [
+  {
+   "image_id": "img_01724",
+   "path": "images/img_01724.png",
+   "label": 3,
+   "model_pred": 6,
+   "model_conf": 0.997,
+   "label_prob": 0.003,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01196",
+   "path": "images/img_01196.png",
+   "label": 4,
+   "model_pred": 1,
+   "model_conf": 0.987,
+   "label_prob": 0.012,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01253",
+   "path": "images/img_01253.png",
+   "label": 3,
+   "model_pred": 1,
+   "model_conf": 0.708,
+   "label_prob": 0.017,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01614",
+   "path": "images/img_01614.png",
+   "label": 3,
+   "model_pred": 4,
+   "model_conf": 0.932,
+   "label_prob": 0.023,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01661",
+   "path": "images/img_01661.png",
+   "label": 3,
+   "model_pred": 2,
+   "model_conf": 0.8,
+   "label_prob": 0.03,
+   "reasons": [
+    "twin",
+    "model"
+   ],
+   "twins": [
+    "img_01392"
+   ]
+  },
+  {
+   "image_id": "img_01249",
+   "path": "images/img_01249.png",
+   "label": 3,
+   "model_pred": 4,
+   "model_conf": 0.922,
+   "label_prob": 0.03,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01210",
+   "path": "images/img_01210.png",
+   "label": 5,
+   "model_pred": 2,
+   "model_conf": 0.92,
+   "label_prob": 0.032,
+   "reasons": [
+    "twin",
+    "model"
+   ],
+   "twins": [
+    "img_00024",
+    "img_00166",
+    "img_00786",
+    "img_01375",
+    "img_01418",
+    "img_01423",
+    "img_01483"
+   ]
+  },
+  {
+   "image_id": "img_01241",
+   "path": "images/img_01241.png",
+   "label": 5,
+   "model_pred": 0,
+   "model_conf": 0.918,
+   "label_prob": 0.038,
+   "reasons": [
+    "twin",
+    "model"
+   ],
+   "twins": [
+    "img_00066",
+    "img_00095",
+    "img_00110",
+    "img_00280",
+    "img_00301",
+    "img_00347",
+    "img_00427",
+    "img_00529",
+    "img_00567",
+    "img_00664",
+    "img_00727",
+    "img_00831",
+    "img_00871",
+    "img_01247",
+    "img_01682"
+   ]
+  },
+  {
+   "image_id": "img_00175",
+   "path": "images/img_00175.png",
+   "label": 5,
+   "model_pred": 0,
+   "model_conf": 0.904,
+   "label_prob": 0.046,
+   "reasons": [
+    "twin",
+    "model"
+   ],
+   "twins": [
+    "img_00088",
+    "img_00099",
+    "img_00111",
+    "img_00113",
+    "img_00388",
+    "img_00449",
+    "img_00475",
+    "img_00479",
+    "img_00670",
+    "img_00713",
+    "img_00723",
+    "img_00804",
+    "img_00869",
+    "img_00947",
+    "img_01111",
+    "img_01161",
+    "img_01224",
+    "img_01259",
+    "img_01387",
+    "img_01474",
+    "img_01596",
+    "img_01640",
+    "img_01655",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_00030",
+   "path": "images/img_00030.png",
+   "label": 3,
+   "model_pred": 2,
+   "model_conf": 0.901,
+   "label_prob": 0.046,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01515",
+   "path": "images/img_01515.png",
+   "label": 3,
+   "model_pred": 6,
+   "model_conf": 0.924,
+   "label_prob": 0.054,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00278",
+   "path": "images/img_00278.png",
+   "label": 3,
+   "model_pred": 4,
+   "model_conf": 0.876,
+   "label_prob": 0.057,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00885",
+   "path": "images/img_00885.png",
+   "label": 3,
+   "model_pred": 2,
+   "model_conf": 0.892,
+   "label_prob": 0.064,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00284",
+   "path": "images/img_00284.png",
+   "label": 5,
+   "model_pred": 2,
+   "model_conf": 0.556,
+   "label_prob": 0.067,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00309",
+    "img_00487",
+    "img_00901",
+    "img_01254",
+    "img_01482",
+    "img_01635"
+   ]
+  },
+  {
+   "image_id": "img_01371",
+   "path": "images/img_01371.png",
+   "label": 1,
+   "model_pred": 4,
+   "model_conf": 0.894,
+   "label_prob": 0.07,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00384",
+   "path": "images/img_00384.png",
+   "label": 2,
+   "model_pred": 0,
+   "model_conf": 0.651,
+   "label_prob": 0.073,
+   "reasons": [
+    "twin",
+    "model"
+   ],
+   "twins": [
+    "img_00183",
+    "img_00771",
+    "img_01613"
+   ]
+  },
+  {
+   "image_id": "img_01327",
+   "path": "images/img_01327.png",
+   "label": 3,
+   "model_pred": 4,
+   "model_conf": 0.878,
+   "label_prob": 0.075,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01499",
+   "path": "images/img_01499.png",
+   "label": 0,
+   "model_pred": 5,
+   "model_conf": 0.9,
+   "label_prob": 0.076,
+   "reasons": [
+    "twin",
+    "model"
+   ],
+   "twins": [
+    "img_00021",
+    "img_00171",
+    "img_00350",
+    "img_01293",
+    "img_01632",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_01617",
+   "path": "images/img_01617.png",
+   "label": 6,
+   "model_pred": 3,
+   "model_conf": 0.864,
+   "label_prob": 0.081,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00103",
+   "path": "images/img_00103.png",
+   "label": 6,
+   "model_pred": 5,
+   "model_conf": 0.873,
+   "label_prob": 0.086,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00669",
+   "path": "images/img_00669.png",
+   "label": 6,
+   "model_pred": 3,
+   "model_conf": 0.856,
+   "label_prob": 0.088,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01486",
+   "path": "images/img_01486.png",
+   "label": 3,
+   "model_pred": 4,
+   "model_conf": 0.853,
+   "label_prob": 0.1,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00450",
+   "path": "images/img_00450.png",
+   "label": 1,
+   "model_pred": 4,
+   "model_conf": 0.858,
+   "label_prob": 0.107,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00222",
+   "path": "images/img_00222.png",
+   "label": 3,
+   "model_pred": 2,
+   "model_conf": 0.867,
+   "label_prob": 0.109,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00673",
+   "path": "images/img_00673.png",
+   "label": 3,
+   "model_pred": 6,
+   "model_conf": 0.89,
+   "label_prob": 0.109,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01269",
+   "path": "images/img_01269.png",
+   "label": 2,
+   "model_pred": 5,
+   "model_conf": 0.721,
+   "label_prob": 0.111,
+   "reasons": [
+    "twin",
+    "model"
+   ],
+   "twins": [
+    "img_00099",
+    "img_00111",
+    "img_00113",
+    "img_00183",
+    "img_00309",
+    "img_00449",
+    "img_00475",
+    "img_00540",
+    "img_00609",
+    "img_00670",
+    "img_00688",
+    "img_00713",
+    "img_00746",
+    "img_00804",
+    "img_00840",
+    "img_00947",
+    "img_01137",
+    "img_01168",
+    "img_01254",
+    "img_01446",
+    "img_01596",
+    "img_01635",
+    "img_01640"
+   ]
+  },
+  {
+   "image_id": "img_01330",
+   "path": "images/img_01330.png",
+   "label": 4,
+   "model_pred": 1,
+   "model_conf": 0.836,
+   "label_prob": 0.129,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_01060",
+   "path": "images/img_01060.png",
+   "label": 3,
+   "model_pred": 4,
+   "model_conf": 0.685,
+   "label_prob": 0.132,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00772",
+   "path": "images/img_00772.png",
+   "label": 3,
+   "model_pred": 4,
+   "model_conf": 0.811,
+   "label_prob": 0.133,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00210",
+   "path": "images/img_00210.png",
+   "label": 3,
+   "model_pred": 2,
+   "model_conf": 0.855,
+   "label_prob": 0.135,
+   "reasons": [
+    "model"
+   ],
+   "twins": []
+  },
+  {
+   "image_id": "img_00154",
+   "path": "images/img_00154.png",
+   "label": 2,
+   "model_pred": 5,
+   "model_conf": 0.668,
+   "label_prob": 0.145,
+   "reasons": [
+    "twin",
+    "model"
+   ],
+   "twins": [
+    "img_00941",
+    "img_01281"
+   ]
+  },
+  {
+   "image_id": "img_01697",
+   "path": "images/img_01697.png",
+   "label": 5,
+   "model_pred": 0,
+   "model_conf": 0.715,
+   "label_prob": 0.233,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00047",
+    "img_00058",
+    "img_00150",
+    "img_00159",
+    "img_00287",
+    "img_00321",
+    "img_00373",
+    "img_00537",
+    "img_00779",
+    "img_00799",
+    "img_00836",
+    "img_00878",
+    "img_00893",
+    "img_00906",
+    "img_00978",
+    "img_01015",
+    "img_01062",
+    "img_01108",
+    "img_01149",
+    "img_01230",
+    "img_01307",
+    "img_01310",
+    "img_01506",
+    "img_01517",
+    "img_01565",
+    "img_01674"
+   ]
+  },
+  {
+   "image_id": "img_00535",
+   "path": "images/img_00535.png",
+   "label": 5,
+   "model_pred": 0,
+   "model_conf": 0.707,
+   "label_prob": 0.234,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00035",
+    "img_00047",
+    "img_00206",
+    "img_00231",
+    "img_00373",
+    "img_00477",
+    "img_00537",
+    "img_00550",
+    "img_00621",
+    "img_00739",
+    "img_00799",
+    "img_00878",
+    "img_00893",
+    "img_01015",
+    "img_01053",
+    "img_01062",
+    "img_01084",
+    "img_01108",
+    "img_01143",
+    "img_01148",
+    "img_01230",
+    "img_01372",
+    "img_01384",
+    "img_01467",
+    "img_01478",
+    "img_01517",
+    "img_01674",
+    "img_01695",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_00751",
+   "path": "images/img_00751.png",
+   "label": 5,
+   "model_pred": 0,
+   "model_conf": 0.69,
+   "label_prob": 0.25,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00088",
+    "img_00099",
+    "img_00113",
+    "img_00251",
+    "img_00388",
+    "img_00395",
+    "img_00475",
+    "img_00479",
+    "img_00723",
+    "img_00804",
+    "img_00869",
+    "img_00947",
+    "img_01111",
+    "img_01161",
+    "img_01224",
+    "img_01259",
+    "img_01387",
+    "img_01596",
+    "img_01655",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_01423",
+   "path": "images/img_01423.png",
+   "label": 0,
+   "model_pred": 5,
+   "model_conf": 0.359,
+   "label_prob": 0.264,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00038",
+    "img_00162",
+    "img_00166",
+    "img_00213",
+    "img_01210",
+    "img_01375"
+   ]
+  },
+  {
+   "image_id": "img_00609",
+   "path": "images/img_00609.png",
+   "label": 5,
+   "model_pred": 0,
+   "model_conf": 0.652,
+   "label_prob": 0.287,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00099",
+    "img_00111",
+    "img_00113",
+    "img_00183",
+    "img_00388",
+    "img_00449",
+    "img_00475",
+    "img_00479",
+    "img_00540",
+    "img_00670",
+    "img_00688",
+    "img_00713",
+    "img_00723",
+    "img_00804",
+    "img_00941",
+    "img_00947",
+    "img_01111",
+    "img_01224",
+    "img_01259",
+    "img_01269",
+    "img_01387",
+    "img_01446",
+    "img_01474",
+    "img_01596",
+    "img_01640",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_00182",
+   "path": "images/img_00182.png",
+   "label": 5,
+   "model_pred": 0,
+   "model_conf": 0.64,
+   "label_prob": 0.293,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00035",
+    "img_00047",
+    "img_00206",
+    "img_00231",
+    "img_00263",
+    "img_00477",
+    "img_00524",
+    "img_00550",
+    "img_00621",
+    "img_00739",
+    "img_00799",
+    "img_01015",
+    "img_01053",
+    "img_01062",
+    "img_01084",
+    "img_01107",
+    "img_01108",
+    "img_01143",
+    "img_01148",
+    "img_01372",
+    "img_01384",
+    "img_01393",
+    "img_01467",
+    "img_01478",
+    "img_01517",
+    "img_01695",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_00090",
+   "path": "images/img_00090.png",
+   "label": 2,
+   "model_pred": 0,
+   "model_conf": 0.613,
+   "label_prob": 0.313,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00564",
+    "img_00930",
+    "img_01191"
+   ]
+  },
+  {
+   "image_id": "img_01392",
+   "path": "images/img_01392.png",
+   "label": 0,
+   "model_pred": 5,
+   "model_conf": 0.572,
+   "label_prob": 0.342,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00038",
+    "img_01171",
+    "img_01661"
+   ]
+  },
+  {
+   "image_id": "img_01374",
+   "path": "images/img_01374.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.385,
+   "label_prob": 0.385,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00564"
+   ]
+  },
+  {
+   "image_id": "img_00171",
+   "path": "images/img_00171.png",
+   "label": 5,
+   "model_pred": 0,
+   "model_conf": 0.527,
+   "label_prob": 0.407,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00058",
+    "img_00150",
+    "img_00159",
+    "img_00287",
+    "img_00321",
+    "img_00363",
+    "img_00373",
+    "img_00779",
+    "img_00836",
+    "img_00906",
+    "img_00917",
+    "img_00978",
+    "img_01187",
+    "img_01230",
+    "img_01307",
+    "img_01310",
+    "img_01499",
+    "img_01503",
+    "img_01506",
+    "img_01565",
+    "img_01676"
+   ]
+  },
+  {
+   "image_id": "img_00869",
+   "path": "images/img_00869.png",
+   "label": 0,
+   "model_pred": 5,
+   "model_conf": 0.513,
+   "label_prob": 0.41,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00261",
+    "img_00751",
+    "img_01136",
+    "img_01259",
+    "img_01497"
+   ]
+  },
+  {
+   "image_id": "img_00358",
+   "path": "images/img_00358.png",
+   "label": 5,
+   "model_pred": 0,
+   "model_conf": 0.492,
+   "label_prob": 0.441,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00466",
+    "img_00671"
+   ]
+  },
+  {
+   "image_id": "img_00487",
+   "path": "images/img_00487.png",
+   "label": 0,
+   "model_pred": 2,
+   "model_conf": 0.462,
+   "label_prob": 0.45,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00198",
+    "img_00284",
+    "img_01152",
+    "img_01574"
+   ]
+  },
+  {
+   "image_id": "img_00059",
+   "path": "images/img_00059.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.455,
+   "label_prob": 0.455,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00377",
+    "img_00542",
+    "img_00706",
+    "img_01010",
+    "img_01169",
+    "img_01411"
+   ]
+  },
+  {
+   "image_id": "img_00201",
+   "path": "images/img_00201.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.467,
+   "label_prob": 0.467,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00468",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_00133",
+   "path": "images/img_00133.png",
+   "label": 0,
+   "model_pred": 5,
+   "model_conf": 0.523,
+   "label_prob": 0.471,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00515",
+    "img_01041",
+    "img_01136",
+    "img_01141",
+    "img_01171",
+    "img_01257",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_00640",
+   "path": "images/img_00640.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.516,
+   "label_prob": 0.516,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00121"
+   ]
+  },
+  {
+   "image_id": "img_01020",
+   "path": "images/img_01020.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.53,
+   "label_prob": 0.53,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00100",
+    "img_00117",
+    "img_00206",
+    "img_00249",
+    "img_00263",
+    "img_00282",
+    "img_00297",
+    "img_00322",
+    "img_00474",
+    "img_00477",
+    "img_00483",
+    "img_00574",
+    "img_00662",
+    "img_00781",
+    "img_00854",
+    "img_00997",
+    "img_01053",
+    "img_01084",
+    "img_01107",
+    "img_01148",
+    "img_01251",
+    "img_01372",
+    "img_01393",
+    "img_01400",
+    "img_01411",
+    "img_01467"
+   ]
+  },
+  {
+   "image_id": "img_01595",
+   "path": "images/img_01595.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.539,
+   "label_prob": 0.539,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00100",
+    "img_00117",
+    "img_00206",
+    "img_00249",
+    "img_00263",
+    "img_00282",
+    "img_00297",
+    "img_00322",
+    "img_00474",
+    "img_00483",
+    "img_00574",
+    "img_00662",
+    "img_00679",
+    "img_00680",
+    "img_00781",
+    "img_00854",
+    "img_00997",
+    "img_01251",
+    "img_01320",
+    "img_01393",
+    "img_01400",
+    "img_01411",
+    "img_01467"
+   ]
+  },
+  {
+   "image_id": "img_00414",
+   "path": "images/img_00414.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.557,
+   "label_prob": 0.557,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00564",
+    "img_01191"
+   ]
+  },
+  {
+   "image_id": "img_00293",
+   "path": "images/img_00293.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.568,
+   "label_prob": 0.568,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00671"
+   ]
+  },
+  {
+   "image_id": "img_00403",
+   "path": "images/img_00403.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.571,
+   "label_prob": 0.571,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00025",
+    "img_00221",
+    "img_00246",
+    "img_00517",
+    "img_01042",
+    "img_01154",
+    "img_01576"
+   ]
+  },
+  {
+   "image_id": "img_01114",
+   "path": "images/img_01114.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.576,
+   "label_prob": 0.576,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00404",
+    "img_00466",
+    "img_00671",
+    "img_00818",
+    "img_01323"
+   ]
+  },
+  {
+   "image_id": "img_00009",
+   "path": "images/img_00009.png",
+   "label": 3,
+   "model_pred": 3,
+   "model_conf": 0.59,
+   "label_prob": 0.59,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01171"
+   ]
+  },
+  {
+   "image_id": "img_00264",
+   "path": "images/img_00264.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.596,
+   "label_prob": 0.596,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00052"
+   ]
+  },
+  {
+   "image_id": "img_01591",
+   "path": "images/img_01591.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.599,
+   "label_prob": 0.599,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01052",
+    "img_01693"
+   ]
+  },
+  {
+   "image_id": "img_01168",
+   "path": "images/img_01168.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.611,
+   "label_prob": 0.611,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00099",
+    "img_00111",
+    "img_00183",
+    "img_00309",
+    "img_00449",
+    "img_00540",
+    "img_00670",
+    "img_00688",
+    "img_00713",
+    "img_00804",
+    "img_00840",
+    "img_01137",
+    "img_01254",
+    "img_01269",
+    "img_01446",
+    "img_01596",
+    "img_01635",
+    "img_01640"
+   ]
+  },
+  {
+   "image_id": "img_00035",
+   "path": "images/img_00035.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.617,
+   "label_prob": 0.617,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00535",
+    "img_01517",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01539",
+   "path": "images/img_01539.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.627,
+   "label_prob": 0.627,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00037",
+    "img_00088",
+    "img_00133",
+    "img_00160",
+    "img_00251",
+    "img_00344",
+    "img_00388",
+    "img_00395",
+    "img_00723",
+    "img_00857",
+    "img_00989",
+    "img_00999",
+    "img_01111",
+    "img_01161",
+    "img_01324",
+    "img_01387",
+    "img_01418",
+    "img_01655",
+    "img_01673",
+    "img_01677"
+   ]
+  },
+  {
+   "image_id": "img_01359",
+   "path": "images/img_01359.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.645,
+   "label_prob": 0.645,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00464",
+    "img_00542",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01198",
+    "img_01521",
+    "img_01634"
+   ]
+  },
+  {
+   "image_id": "img_01702",
+   "path": "images/img_01702.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.648,
+   "label_prob": 0.648,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00035",
+    "img_00047",
+    "img_00121",
+    "img_00182",
+    "img_00231",
+    "img_00524",
+    "img_00535",
+    "img_00537",
+    "img_00574",
+    "img_00621",
+    "img_00675",
+    "img_00724",
+    "img_00739",
+    "img_00799",
+    "img_00878",
+    "img_00893",
+    "img_01015",
+    "img_01053",
+    "img_01062",
+    "img_01084",
+    "img_01108",
+    "img_01143",
+    "img_01148",
+    "img_01372",
+    "img_01478",
+    "img_01674",
+    "img_01695",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00110",
+   "path": "images/img_00110.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.658,
+   "label_prob": 0.658,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01241"
+   ]
+  },
+  {
+   "image_id": "img_01562",
+   "path": "images/img_01562.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.685,
+   "label_prob": 0.685,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00237"
+   ]
+  },
+  {
+   "image_id": "img_00625",
+   "path": "images/img_00625.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.689,
+   "label_prob": 0.689,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00244",
+    "img_00246",
+    "img_00324",
+    "img_00366",
+    "img_00517",
+    "img_00766",
+    "img_00776",
+    "img_01154",
+    "img_01712"
+   ]
+  },
+  {
+   "image_id": "img_00574",
+   "path": "images/img_00574.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.689,
+   "label_prob": 0.689,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01020",
+    "img_01380",
+    "img_01484",
+    "img_01595",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_01136",
+   "path": "images/img_01136.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.699,
+   "label_prob": 0.699,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00037",
+    "img_00088",
+    "img_00133",
+    "img_00160",
+    "img_00251",
+    "img_00344",
+    "img_00388",
+    "img_00395",
+    "img_00479",
+    "img_00723",
+    "img_00857",
+    "img_00869",
+    "img_00989",
+    "img_00999",
+    "img_01111",
+    "img_01161",
+    "img_01224",
+    "img_01387",
+    "img_01418",
+    "img_01655",
+    "img_01673",
+    "img_01677",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_00097",
+   "path": "images/img_00097.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.7,
+   "label_prob": 0.7,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00047",
+    "img_00121",
+    "img_00221",
+    "img_00258",
+    "img_00399",
+    "img_00537",
+    "img_00594",
+    "img_00621",
+    "img_00739",
+    "img_00799",
+    "img_00836",
+    "img_00878",
+    "img_00893",
+    "img_01042",
+    "img_01108",
+    "img_01113",
+    "img_01149",
+    "img_01395",
+    "img_01445",
+    "img_01621",
+    "img_01674"
+   ]
+  },
+  {
+   "image_id": "img_01497",
+   "path": "images/img_01497.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.701,
+   "label_prob": 0.701,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00388",
+    "img_00479",
+    "img_00723",
+    "img_00869",
+    "img_01161",
+    "img_01655",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_00113",
+   "path": "images/img_00113.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.707,
+   "label_prob": 0.707,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00609",
+    "img_00746",
+    "img_00751",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00999",
+   "path": "images/img_00999.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.707,
+   "label_prob": 0.707,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00515",
+    "img_00520",
+    "img_01041",
+    "img_01136",
+    "img_01141",
+    "img_01171",
+    "img_01257",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_00111",
+   "path": "images/img_00111.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.729,
+   "label_prob": 0.729,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00568",
+    "img_00609",
+    "img_00746",
+    "img_01168",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00903",
+   "path": "images/img_00903.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.731,
+   "label_prob": 0.731,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00047",
+    "img_00231",
+    "img_00550",
+    "img_01015",
+    "img_01062",
+    "img_01108",
+    "img_01143",
+    "img_01230",
+    "img_01384",
+    "img_01631",
+    "img_01695"
+   ]
+  },
+  {
+   "image_id": "img_01682",
+   "path": "images/img_01682.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.732,
+   "label_prob": 0.732,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01241",
+    "img_01567",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_00178",
+   "path": "images/img_00178.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.735,
+   "label_prob": 0.735,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00549",
+    "img_00626",
+    "img_00676",
+    "img_00802",
+    "img_01065",
+    "img_01119",
+    "img_01255",
+    "img_01275",
+    "img_01291",
+    "img_01320",
+    "img_01359"
+   ]
+  },
+  {
+   "image_id": "img_00524",
+   "path": "images/img_00524.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.749,
+   "label_prob": 0.749,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_00621",
+   "path": "images/img_00621.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.751,
+   "label_prob": 0.751,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00182",
+    "img_00535",
+    "img_00675",
+    "img_01517",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01673",
+   "path": "images/img_01673.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.76,
+   "label_prob": 0.76,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00332",
+    "img_00957",
+    "img_01136",
+    "img_01160",
+    "img_01415",
+    "img_01539",
+    "img_01700"
+   ]
+  },
+  {
+   "image_id": "img_01484",
+   "path": "images/img_01484.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.765,
+   "label_prob": 0.765,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00100",
+    "img_00117",
+    "img_00206",
+    "img_00249",
+    "img_00263",
+    "img_00282",
+    "img_00297",
+    "img_00322",
+    "img_00474",
+    "img_00483",
+    "img_00574",
+    "img_00662",
+    "img_00724",
+    "img_00781",
+    "img_00854",
+    "img_00997",
+    "img_01053",
+    "img_01084",
+    "img_01148",
+    "img_01251",
+    "img_01393",
+    "img_01400",
+    "img_01411",
+    "img_01467",
+    "img_01478"
+   ]
+  },
+  {
+   "image_id": "img_00302",
+   "path": "images/img_00302.png",
+   "label": 6,
+   "model_pred": 6,
+   "model_conf": 0.771,
+   "label_prob": 0.771,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01191"
+   ]
+  },
+  {
+   "image_id": "img_00399",
+   "path": "images/img_00399.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.776,
+   "label_prob": 0.776,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00025",
+    "img_00097",
+    "img_00150",
+    "img_00287",
+    "img_00321",
+    "img_00373",
+    "img_00537",
+    "img_00606",
+    "img_00779",
+    "img_00836",
+    "img_00878",
+    "img_00906",
+    "img_00978",
+    "img_01042",
+    "img_01108",
+    "img_01149",
+    "img_01307",
+    "img_01310",
+    "img_01445",
+    "img_01506",
+    "img_01674"
+   ]
+  },
+  {
+   "image_id": "img_00857",
+   "path": "images/img_00857.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.776,
+   "label_prob": 0.776,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00332",
+    "img_00515",
+    "img_01136",
+    "img_01415",
+    "img_01539",
+    "img_01700"
+   ]
+  },
+  {
+   "image_id": "img_00707",
+   "path": "images/img_00707.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.792,
+   "label_prob": 0.792,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00714"
+   ]
+  },
+  {
+   "image_id": "img_00455",
+   "path": "images/img_00455.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.798,
+   "label_prob": 0.798,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00121",
+    "img_00258"
+   ]
+  },
+  {
+   "image_id": "img_01171",
+   "path": "images/img_01171.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.799,
+   "label_prob": 0.799,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00009",
+    "img_00133",
+    "img_00999",
+    "img_01392"
+   ]
+  },
+  {
+   "image_id": "img_00423",
+   "path": "images/img_00423.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.801,
+   "label_prob": 0.801,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00058",
+    "img_00150",
+    "img_00159",
+    "img_00287",
+    "img_00321",
+    "img_00363",
+    "img_00373",
+    "img_00779",
+    "img_00836",
+    "img_00906",
+    "img_00917",
+    "img_00978",
+    "img_01187",
+    "img_01307",
+    "img_01310",
+    "img_01503",
+    "img_01506",
+    "img_01565",
+    "img_01676"
+   ]
+  },
+  {
+   "image_id": "img_00632",
+   "path": "images/img_00632.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.81,
+   "label_prob": 0.81,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00479",
+    "img_00723",
+    "img_01224",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_01259",
+   "path": "images/img_01259.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.812,
+   "label_prob": 0.812,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00099",
+    "img_00111",
+    "img_00113",
+    "img_00175",
+    "img_00183",
+    "img_00261",
+    "img_00388",
+    "img_00449",
+    "img_00475",
+    "img_00479",
+    "img_00609",
+    "img_00670",
+    "img_00713",
+    "img_00723",
+    "img_00746",
+    "img_00751",
+    "img_00804",
+    "img_00869",
+    "img_00947",
+    "img_01111",
+    "img_01161",
+    "img_01224",
+    "img_01387",
+    "img_01596",
+    "img_01640",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_01257",
+   "path": "images/img_01257.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.814,
+   "label_prob": 0.814,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00037",
+    "img_00088",
+    "img_00133",
+    "img_00251",
+    "img_00344",
+    "img_00388",
+    "img_00999",
+    "img_01111",
+    "img_01161",
+    "img_01677"
+   ]
+  },
+  {
+   "image_id": "img_00854",
+   "path": "images/img_00854.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.817,
+   "label_prob": 0.817,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00377",
+    "img_00706",
+    "img_01010",
+    "img_01020",
+    "img_01074",
+    "img_01169",
+    "img_01236",
+    "img_01348",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_01324",
+   "path": "images/img_01324.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.826,
+   "label_prob": 0.826,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_01152",
+   "path": "images/img_01152.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.827,
+   "label_prob": 0.827,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00309",
+    "img_00487",
+    "img_00840",
+    "img_00901",
+    "img_01137",
+    "img_01254",
+    "img_01482",
+    "img_01635"
+   ]
+  },
+  {
+   "image_id": "img_01674",
+   "path": "images/img_01674.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.834,
+   "label_prob": 0.834,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00399",
+    "img_00535",
+    "img_01047",
+    "img_01077",
+    "img_01395",
+    "img_01517",
+    "img_01621",
+    "img_01697",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_01187",
+   "path": "images/img_01187.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.838,
+   "label_prob": 0.838,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00350",
+    "img_00423"
+   ]
+  },
+  {
+   "image_id": "img_00121",
+   "path": "images/img_00121.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.84,
+   "label_prob": 0.84,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00455",
+    "img_00594",
+    "img_00640",
+    "img_00677",
+    "img_01566",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_00997",
+   "path": "images/img_00997.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.846,
+   "label_prob": 0.846,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00241",
+    "img_01020",
+    "img_01074",
+    "img_01236",
+    "img_01348",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00594",
+   "path": "images/img_00594.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.847,
+   "label_prob": 0.847,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00121",
+    "img_00221",
+    "img_00258",
+    "img_00537",
+    "img_00730",
+    "img_00787",
+    "img_00800",
+    "img_01042",
+    "img_01113",
+    "img_01149",
+    "img_01154",
+    "img_01445",
+    "img_01576"
+   ]
+  },
+  {
+   "image_id": "img_01691",
+   "path": "images/img_01691.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.848,
+   "label_prob": 0.848,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00095",
+    "img_00137",
+    "img_00301",
+    "img_00567",
+    "img_00664",
+    "img_00727",
+    "img_00831",
+    "img_00895",
+    "img_00917",
+    "img_01247",
+    "img_01499",
+    "img_01696"
+   ]
+  },
+  {
+   "image_id": "img_01314",
+   "path": "images/img_01314.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.849,
+   "label_prob": 0.849,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00058",
+    "img_00150",
+    "img_00159",
+    "img_00287",
+    "img_00321",
+    "img_00373",
+    "img_00779",
+    "img_00836",
+    "img_00906",
+    "img_00917",
+    "img_00978",
+    "img_01149",
+    "img_01307",
+    "img_01310",
+    "img_01506",
+    "img_01565",
+    "img_01676"
+   ]
+  },
+  {
+   "image_id": "img_00427",
+   "path": "images/img_00427.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.849,
+   "label_prob": 0.849,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01241",
+    "img_01567",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_01411",
+   "path": "images/img_01411.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.851,
+   "label_prob": 0.851,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00059",
+    "img_00100",
+    "img_00117",
+    "img_00249",
+    "img_00297",
+    "img_00377",
+    "img_00442",
+    "img_00483",
+    "img_00662",
+    "img_00679",
+    "img_00680",
+    "img_00781",
+    "img_00854",
+    "img_01020",
+    "img_01169",
+    "img_01236",
+    "img_01251",
+    "img_01275",
+    "img_01320",
+    "img_01348",
+    "img_01400",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_01375",
+   "path": "images/img_01375.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.853,
+   "label_prob": 0.853,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00024",
+    "img_00038",
+    "img_00160",
+    "img_00162",
+    "img_00786",
+    "img_01210",
+    "img_01418",
+    "img_01423",
+    "img_01483"
+   ]
+  },
+  {
+   "image_id": "img_01631",
+   "path": "images/img_01631.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.856,
+   "label_prob": 0.856,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00903"
+   ]
+  },
+  {
+   "image_id": "img_00038",
+   "path": "images/img_00038.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.859,
+   "label_prob": 0.859,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00024",
+    "img_00037",
+    "img_00166",
+    "img_00344",
+    "img_00786",
+    "img_01375",
+    "img_01392",
+    "img_01418",
+    "img_01423",
+    "img_01483"
+   ]
+  },
+  {
+   "image_id": "img_01119",
+   "path": "images/img_01119.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.861,
+   "label_prob": 0.861,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00464",
+    "img_00542",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01169",
+    "img_01198",
+    "img_01521",
+    "img_01634"
+   ]
+  },
+  {
+   "image_id": "img_00047",
+   "path": "images/img_00047.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.862,
+   "label_prob": 0.862,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00182",
+    "img_00535",
+    "img_00675",
+    "img_00681",
+    "img_00758",
+    "img_00903",
+    "img_01517",
+    "img_01697",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01681",
+   "path": "images/img_01681.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.862,
+   "label_prob": 0.862,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00157",
+    "img_00175",
+    "img_00261",
+    "img_00490",
+    "img_00609",
+    "img_00632",
+    "img_00746",
+    "img_00751",
+    "img_01136",
+    "img_01259",
+    "img_01308",
+    "img_01497"
+   ]
+  },
+  {
+   "image_id": "img_00802",
+   "path": "images/img_00802.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.862,
+   "label_prob": 0.862,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01521",
+    "img_01634"
+   ]
+  },
+  {
+   "image_id": "img_01161",
+   "path": "images/img_01161.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.863,
+   "label_prob": 0.863,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00157",
+    "img_00175",
+    "img_00261",
+    "img_00332",
+    "img_00490",
+    "img_00515",
+    "img_00751",
+    "img_00957",
+    "img_01041",
+    "img_01136",
+    "img_01257",
+    "img_01259",
+    "img_01308",
+    "img_01497",
+    "img_01539",
+    "img_01700"
+   ]
+  },
+  {
+   "image_id": "img_00221",
+   "path": "images/img_00221.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.866,
+   "label_prob": 0.866,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00403",
+    "img_00594",
+    "img_01395",
+    "img_01566",
+    "img_01621"
+   ]
+  },
+  {
+   "image_id": "img_01123",
+   "path": "images/img_01123.png",
+   "label": 4,
+   "model_pred": 4,
+   "model_conf": 0.875,
+   "label_prob": 0.875,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00070",
+    "img_00119",
+    "img_00148",
+    "img_00389",
+    "img_00786",
+    "img_00793",
+    "img_01051",
+    "img_01377"
+   ]
+  },
+  {
+   "image_id": "img_01434",
+   "path": "images/img_01434.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.875,
+   "label_prob": 0.875,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00100",
+    "img_00117",
+    "img_00206",
+    "img_00249",
+    "img_00263",
+    "img_00282",
+    "img_00297",
+    "img_00322",
+    "img_00474",
+    "img_00483",
+    "img_00662",
+    "img_00679",
+    "img_00680",
+    "img_00781",
+    "img_00854",
+    "img_00997",
+    "img_01251",
+    "img_01393",
+    "img_01400",
+    "img_01411",
+    "img_01467"
+   ]
+  },
+  {
+   "image_id": "img_00705",
+   "path": "images/img_00705.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.876,
+   "label_prob": 0.876,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00520"
+   ]
+  },
+  {
+   "image_id": "img_01230",
+   "path": "images/img_01230.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.882,
+   "label_prob": 0.882,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00535",
+    "img_00758",
+    "img_00903",
+    "img_01077",
+    "img_01697",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00675",
+   "path": "images/img_00675.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.883,
+   "label_prob": 0.883,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00047",
+    "img_00231",
+    "img_00621",
+    "img_00799",
+    "img_00878",
+    "img_00893",
+    "img_01015",
+    "img_01062",
+    "img_01108",
+    "img_01143",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_01415",
+   "path": "images/img_01415.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.887,
+   "label_prob": 0.887,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00332",
+    "img_00723",
+    "img_00857",
+    "img_00989",
+    "img_01474",
+    "img_01655",
+    "img_01673"
+   ]
+  },
+  {
+   "image_id": "img_01108",
+   "path": "images/img_01108.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.892,
+   "label_prob": 0.892,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00182",
+    "img_00399",
+    "img_00535",
+    "img_00675",
+    "img_00758",
+    "img_00903",
+    "img_01047",
+    "img_01077",
+    "img_01517",
+    "img_01697",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00213",
+   "path": "images/img_00213.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.893,
+   "label_prob": 0.893,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00024",
+    "img_00070",
+    "img_00148",
+    "img_00166",
+    "img_00389",
+    "img_00786",
+    "img_01051",
+    "img_01423",
+    "img_01483"
+   ]
+  },
+  {
+   "image_id": "img_00263",
+   "path": "images/img_00263.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.893,
+   "label_prob": 0.893,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_01020",
+    "img_01074",
+    "img_01236",
+    "img_01348",
+    "img_01434",
+    "img_01484",
+    "img_01595",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00515",
+   "path": "images/img_00515.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.894,
+   "label_prob": 0.894,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00037",
+    "img_00088",
+    "img_00133",
+    "img_00160",
+    "img_00251",
+    "img_00344",
+    "img_00388",
+    "img_00395",
+    "img_00723",
+    "img_00857",
+    "img_00999",
+    "img_01111",
+    "img_01161",
+    "img_01387",
+    "img_01418",
+    "img_01655",
+    "img_01677"
+   ]
+  },
+  {
+   "image_id": "img_01446",
+   "path": "images/img_01446.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.894,
+   "label_prob": 0.894,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00609",
+    "img_01168",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_01074",
+   "path": "images/img_01074.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.896,
+   "label_prob": 0.896,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00100",
+    "img_00206",
+    "img_00249",
+    "img_00263",
+    "img_00483",
+    "img_00662",
+    "img_00781",
+    "img_00854",
+    "img_00997",
+    "img_01251",
+    "img_01393"
+   ]
+  },
+  {
+   "image_id": "img_01655",
+   "path": "images/img_01655.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.896,
+   "label_prob": 0.896,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00261",
+    "img_00332",
+    "img_00515",
+    "img_00751",
+    "img_00957",
+    "img_01136",
+    "img_01415",
+    "img_01497",
+    "img_01539",
+    "img_01700"
+   ]
+  },
+  {
+   "image_id": "img_01384",
+   "path": "images/img_01384.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.898,
+   "label_prob": 0.898,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00535",
+    "img_00903",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01224",
+   "path": "images/img_01224.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.901,
+   "label_prob": 0.901,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00157",
+    "img_00175",
+    "img_00261",
+    "img_00609",
+    "img_00632",
+    "img_00746",
+    "img_00751",
+    "img_01136",
+    "img_01259",
+    "img_01308"
+   ]
+  },
+  {
+   "image_id": "img_01695",
+   "path": "images/img_01695.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.901,
+   "label_prob": 0.901,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00535",
+    "img_00681",
+    "img_00758",
+    "img_00903",
+    "img_01517",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01517",
+   "path": "images/img_01517.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.902,
+   "label_prob": 0.902,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00035",
+    "img_00047",
+    "img_00182",
+    "img_00231",
+    "img_00535",
+    "img_00537",
+    "img_00621",
+    "img_00739",
+    "img_00799",
+    "img_00836",
+    "img_00878",
+    "img_00893",
+    "img_01015",
+    "img_01062",
+    "img_01108",
+    "img_01143",
+    "img_01148",
+    "img_01372",
+    "img_01478",
+    "img_01674",
+    "img_01695",
+    "img_01697",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01015",
+   "path": "images/img_01015.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.902,
+   "label_prob": 0.902,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00535",
+    "img_00675",
+    "img_00758",
+    "img_00903",
+    "img_01517",
+    "img_01697",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00714",
+   "path": "images/img_00714.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.902,
+   "label_prob": 0.902,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00707",
+    "img_00891"
+   ]
+  },
+  {
+   "image_id": "img_00804",
+   "path": "images/img_00804.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.903,
+   "label_prob": 0.903,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00609",
+    "img_00746",
+    "img_00751",
+    "img_01168",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_01308",
+   "path": "images/img_01308.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.904,
+   "label_prob": 0.904,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00088",
+    "img_00251",
+    "img_00388",
+    "img_00479",
+    "img_00723",
+    "img_01111",
+    "img_01161",
+    "img_01224",
+    "img_01387",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_00099",
+   "path": "images/img_00099.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.905,
+   "label_prob": 0.905,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00609",
+    "img_00746",
+    "img_00751",
+    "img_01168",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00373",
+   "path": "images/img_00373.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.906,
+   "label_prob": 0.906,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00399",
+    "img_00423",
+    "img_00535",
+    "img_00606",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_00550",
+   "path": "images/img_00550.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.906,
+   "label_prob": 0.906,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_00535",
+    "img_00758",
+    "img_00903",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01213",
+   "path": "images/img_01213.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.907,
+   "label_prob": 0.907,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00786"
+   ]
+  },
+  {
+   "image_id": "img_00917",
+   "path": "images/img_00917.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.908,
+   "label_prob": 0.908,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00021",
+    "img_00171",
+    "img_00296",
+    "img_00350",
+    "img_00423",
+    "img_01293",
+    "img_01314",
+    "img_01632",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_01236",
+   "path": "images/img_01236.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.914,
+   "label_prob": 0.914,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00100",
+    "img_00117",
+    "img_00206",
+    "img_00249",
+    "img_00263",
+    "img_00282",
+    "img_00297",
+    "img_00474",
+    "img_00483",
+    "img_00662",
+    "img_00679",
+    "img_00680",
+    "img_00781",
+    "img_00854",
+    "img_00997",
+    "img_01251",
+    "img_01275",
+    "img_01320",
+    "img_01393",
+    "img_01400",
+    "img_01411",
+    "img_01467"
+   ]
+  },
+  {
+   "image_id": "img_01596",
+   "path": "images/img_01596.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.914,
+   "label_prob": 0.914,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00568",
+    "img_00609",
+    "img_00746",
+    "img_00751",
+    "img_01168",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_01459",
+   "path": "images/img_01459.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.914,
+   "label_prob": 0.914,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00331",
+    "img_00564",
+    "img_01147"
+   ]
+  },
+  {
+   "image_id": "img_01041",
+   "path": "images/img_01041.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.915,
+   "label_prob": 0.915,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00037",
+    "img_00088",
+    "img_00133",
+    "img_00251",
+    "img_00344",
+    "img_00388",
+    "img_00999",
+    "img_01111",
+    "img_01161",
+    "img_01677"
+   ]
+  },
+  {
+   "image_id": "img_01291",
+   "path": "images/img_01291.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.916,
+   "label_prob": 0.916,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00464",
+    "img_00542",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01169",
+    "img_01198",
+    "img_01634"
+   ]
+  },
+  {
+   "image_id": "img_00021",
+   "path": "images/img_00021.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.917,
+   "label_prob": 0.917,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00137",
+    "img_00301",
+    "img_00545",
+    "img_00831",
+    "img_00895",
+    "img_00917",
+    "img_01247",
+    "img_01499",
+    "img_01676",
+    "img_01696"
+   ]
+  },
+  {
+   "image_id": "img_00166",
+   "path": "images/img_00166.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.918,
+   "label_prob": 0.918,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00024",
+    "img_00038",
+    "img_00070",
+    "img_00148",
+    "img_00213",
+    "img_00389",
+    "img_00786",
+    "img_01051",
+    "img_01210",
+    "img_01377",
+    "img_01423",
+    "img_01483"
+   ]
+  },
+  {
+   "image_id": "img_01730",
+   "path": "images/img_01730.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.918,
+   "label_prob": 0.918,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00035",
+    "img_00047",
+    "img_00206",
+    "img_00231",
+    "img_00263",
+    "img_00477",
+    "img_00550",
+    "img_00621",
+    "img_00739",
+    "img_00799",
+    "img_00878",
+    "img_00893",
+    "img_01015",
+    "img_01053",
+    "img_01062",
+    "img_01084",
+    "img_01107",
+    "img_01108",
+    "img_01143",
+    "img_01148",
+    "img_01230",
+    "img_01372",
+    "img_01384",
+    "img_01393",
+    "img_01467",
+    "img_01478",
+    "img_01517",
+    "img_01695",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_01573",
+   "path": "images/img_01573.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.918,
+   "label_prob": 0.918,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00143",
+    "img_00201",
+    "img_00280",
+    "img_00347",
+    "img_00427",
+    "img_00428",
+    "img_00529",
+    "img_00871",
+    "img_00891",
+    "img_00901",
+    "img_01482",
+    "img_01682"
+   ]
+  },
+  {
+   "image_id": "img_01640",
+   "path": "images/img_01640.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.92,
+   "label_prob": 0.92,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00609",
+    "img_00746",
+    "img_01168",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_01084",
+   "path": "images/img_01084.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.922,
+   "label_prob": 0.922,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_00535",
+    "img_01020",
+    "img_01484",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00237",
+   "path": "images/img_00237.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.922,
+   "label_prob": 0.922,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00697",
+    "img_00868",
+    "img_01562"
+   ]
+  },
+  {
+   "image_id": "img_00619",
+   "path": "images/img_00619.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.923,
+   "label_prob": 0.923,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01271",
+    "img_01343"
+   ]
+  },
+  {
+   "image_id": "img_00670",
+   "path": "images/img_00670.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.924,
+   "label_prob": 0.924,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00568",
+    "img_00609",
+    "img_00746",
+    "img_01168",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00947",
+   "path": "images/img_00947.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.924,
+   "label_prob": 0.924,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00609",
+    "img_00746",
+    "img_00751",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00706",
+   "path": "images/img_00706.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.925,
+   "label_prob": 0.925,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00059",
+    "img_00120",
+    "img_00249",
+    "img_00549",
+    "img_00626",
+    "img_00662",
+    "img_00679",
+    "img_00680",
+    "img_00781",
+    "img_00802",
+    "img_00854",
+    "img_01065",
+    "img_01119",
+    "img_01251",
+    "img_01275",
+    "img_01291",
+    "img_01320",
+    "img_01359"
+   ]
+  },
+  {
+   "image_id": "img_00479",
+   "path": "images/img_00479.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.925,
+   "label_prob": 0.925,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00157",
+    "img_00175",
+    "img_00261",
+    "img_00609",
+    "img_00632",
+    "img_00746",
+    "img_00751",
+    "img_01136",
+    "img_01259",
+    "img_01308",
+    "img_01497"
+   ]
+  },
+  {
+   "image_id": "img_00251",
+   "path": "images/img_00251.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.925,
+   "label_prob": 0.925,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00515",
+    "img_00751",
+    "img_01041",
+    "img_01136",
+    "img_01141",
+    "img_01257",
+    "img_01308",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_00540",
+   "path": "images/img_00540.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.926,
+   "label_prob": 0.926,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00609",
+    "img_01168",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00871",
+   "path": "images/img_00871.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.926,
+   "label_prob": 0.926,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01241",
+    "img_01321",
+    "img_01567",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_00301",
+   "path": "images/img_00301.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.927,
+   "label_prob": 0.927,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00021",
+    "img_01201",
+    "img_01241",
+    "img_01293",
+    "img_01567",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_00366",
+   "path": "images/img_00366.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.927,
+   "label_prob": 0.927,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00439",
+    "img_00625",
+    "img_00766",
+    "img_00808",
+    "img_01052",
+    "img_01533"
+   ]
+  },
+  {
+   "image_id": "img_01506",
+   "path": "images/img_01506.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.928,
+   "label_prob": 0.928,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00399",
+    "img_00423",
+    "img_00606",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_01255",
+   "path": "images/img_01255.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.928,
+   "label_prob": 0.928,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00464",
+    "img_00542",
+    "img_00990",
+    "img_01010",
+    "img_01198",
+    "img_01521",
+    "img_01634"
+   ]
+  },
+  {
+   "image_id": "img_01254",
+   "path": "images/img_01254.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.928,
+   "label_prob": 0.928,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00284",
+    "img_01152",
+    "img_01168",
+    "img_01269",
+    "img_01574"
+   ]
+  },
+  {
+   "image_id": "img_00671",
+   "path": "images/img_00671.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.929,
+   "label_prob": 0.929,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00293",
+    "img_00358",
+    "img_01114"
+   ]
+  },
+  {
+   "image_id": "img_00891",
+   "path": "images/img_00891.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.929,
+   "label_prob": 0.929,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00378",
+    "img_00714",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_01634",
+   "path": "images/img_01634.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.929,
+   "label_prob": 0.929,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00549",
+    "img_00626",
+    "img_00676",
+    "img_00802",
+    "img_01065",
+    "img_01119",
+    "img_01255",
+    "img_01291",
+    "img_01359"
+   ]
+  },
+  {
+   "image_id": "img_00183",
+   "path": "images/img_00183.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.93,
+   "label_prob": 0.93,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00384",
+    "img_00609",
+    "img_00746",
+    "img_01168",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00781",
+   "path": "images/img_00781.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.93,
+   "label_prob": 0.93,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00377",
+    "img_00599",
+    "img_00706",
+    "img_01010",
+    "img_01020",
+    "img_01074",
+    "img_01169",
+    "img_01236",
+    "img_01348",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00990",
+   "path": "images/img_00990.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.93,
+   "label_prob": 0.93,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00549",
+    "img_00626",
+    "img_00676",
+    "img_00680",
+    "img_00802",
+    "img_01065",
+    "img_01119",
+    "img_01255",
+    "img_01275",
+    "img_01291",
+    "img_01320",
+    "img_01359"
+   ]
+  },
+  {
+   "image_id": "img_00088",
+   "path": "images/img_00088.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.931,
+   "label_prob": 0.931,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00261",
+    "img_00515",
+    "img_00751",
+    "img_01041",
+    "img_01136",
+    "img_01257",
+    "img_01308",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_00723",
+   "path": "images/img_00723.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.931,
+   "label_prob": 0.931,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00157",
+    "img_00175",
+    "img_00261",
+    "img_00490",
+    "img_00515",
+    "img_00609",
+    "img_00632",
+    "img_00746",
+    "img_00751",
+    "img_00957",
+    "img_01136",
+    "img_01259",
+    "img_01308",
+    "img_01415",
+    "img_01497",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_01387",
+   "path": "images/img_01387.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.931,
+   "label_prob": 0.931,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00261",
+    "img_00515",
+    "img_00609",
+    "img_00746",
+    "img_00751",
+    "img_01136",
+    "img_01259",
+    "img_01308",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_01143",
+   "path": "images/img_01143.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.931,
+   "label_prob": 0.931,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00535",
+    "img_00675",
+    "img_00681",
+    "img_00903",
+    "img_01517",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00800",
+   "path": "images/img_00800.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.931,
+   "label_prob": 0.931,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00594",
+    "img_01380",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_01247",
+   "path": "images/img_01247.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.932,
+   "label_prob": 0.932,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00021",
+    "img_01201",
+    "img_01241",
+    "img_01293",
+    "img_01567",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_00124",
+   "path": "images/img_00124.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.932,
+   "label_prob": 0.932,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01271"
+   ]
+  },
+  {
+   "image_id": "img_01310",
+   "path": "images/img_01310.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.934,
+   "label_prob": 0.934,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00296",
+    "img_00350",
+    "img_00399",
+    "img_00423",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_00249",
+   "path": "images/img_00249.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.934,
+   "label_prob": 0.934,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00442",
+    "img_00599",
+    "img_00706",
+    "img_01020",
+    "img_01074",
+    "img_01169",
+    "img_01236",
+    "img_01348",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00464",
+   "path": "images/img_00464.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.934,
+   "label_prob": 0.934,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00549",
+    "img_00626",
+    "img_00676",
+    "img_01065",
+    "img_01119",
+    "img_01255",
+    "img_01291",
+    "img_01359"
+   ]
+  },
+  {
+   "image_id": "img_00024",
+   "path": "images/img_00024.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.935,
+   "label_prob": 0.935,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00038",
+    "img_00162",
+    "img_00166",
+    "img_00213",
+    "img_01210",
+    "img_01375"
+   ]
+  },
+  {
+   "image_id": "img_00564",
+   "path": "images/img_00564.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.935,
+   "label_prob": 0.935,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00090",
+    "img_00414",
+    "img_01374",
+    "img_01459"
+   ]
+  },
+  {
+   "image_id": "img_00143",
+   "path": "images/img_00143.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.935,
+   "label_prob": 0.935,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00198",
+    "img_01321",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_00978",
+   "path": "images/img_00978.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.935,
+   "label_prob": 0.935,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00399",
+    "img_00423",
+    "img_00606",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_01467",
+   "path": "images/img_01467.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.935,
+   "label_prob": 0.935,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_00535",
+    "img_01020",
+    "img_01236",
+    "img_01348",
+    "img_01434",
+    "img_01484",
+    "img_01595",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00309",
+   "path": "images/img_00309.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.935,
+   "label_prob": 0.935,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00198",
+    "img_00204",
+    "img_00284",
+    "img_01152",
+    "img_01168",
+    "img_01269",
+    "img_01574"
+   ]
+  },
+  {
+   "image_id": "img_00297",
+   "path": "images/img_00297.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.935,
+   "label_prob": 0.935,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01020",
+    "img_01236",
+    "img_01380",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00662",
+   "path": "images/img_00662.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.935,
+   "label_prob": 0.935,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00377",
+    "img_00442",
+    "img_00599",
+    "img_00706",
+    "img_01020",
+    "img_01074",
+    "img_01169",
+    "img_01236",
+    "img_01348",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_01154",
+   "path": "images/img_01154.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.935,
+   "label_prob": 0.935,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00403",
+    "img_00439",
+    "img_00594",
+    "img_00625",
+    "img_00766",
+    "img_00808",
+    "img_01052",
+    "img_01395",
+    "img_01533",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_01321",
+   "path": "images/img_01321.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.936,
+   "label_prob": 0.936,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00143",
+    "img_00428",
+    "img_00871"
+   ]
+  },
+  {
+   "image_id": "img_00388",
+   "path": "images/img_00388.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.936,
+   "label_prob": 0.936,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00157",
+    "img_00175",
+    "img_00261",
+    "img_00490",
+    "img_00515",
+    "img_00609",
+    "img_00751",
+    "img_01041",
+    "img_01136",
+    "img_01257",
+    "img_01259",
+    "img_01308",
+    "img_01497",
+    "img_01539",
+    "img_01700"
+   ]
+  },
+  {
+   "image_id": "img_01400",
+   "path": "images/img_01400.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.936,
+   "label_prob": 0.936,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00442",
+    "img_01020",
+    "img_01236",
+    "img_01348",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00664",
+   "path": "images/img_00664.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.936,
+   "label_prob": 0.936,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01241",
+    "img_01293",
+    "img_01567",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_01160",
+   "path": "images/img_01160.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.936,
+   "label_prob": 0.936,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00989",
+    "img_01673"
+   ]
+  },
+  {
+   "image_id": "img_00350",
+   "path": "images/img_00350.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.937,
+   "label_prob": 0.937,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00058",
+    "img_00137",
+    "img_00287",
+    "img_00831",
+    "img_00895",
+    "img_00917",
+    "img_01187",
+    "img_01310",
+    "img_01499",
+    "img_01503",
+    "img_01676",
+    "img_01696"
+   ]
+  },
+  {
+   "image_id": "img_01191",
+   "path": "images/img_01191.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.937,
+   "label_prob": 0.937,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00090",
+    "img_00169",
+    "img_00302",
+    "img_00414"
+   ]
+  },
+  {
+   "image_id": "img_01141",
+   "path": "images/img_01141.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.937,
+   "label_prob": 0.937,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00133",
+    "img_00251",
+    "img_00999"
+   ]
+  },
+  {
+   "image_id": "img_00321",
+   "path": "images/img_00321.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.937,
+   "label_prob": 0.937,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00296",
+    "img_00399",
+    "img_00423",
+    "img_01047",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_00449",
+   "path": "images/img_00449.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.937,
+   "label_prob": 0.937,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00568",
+    "img_00609",
+    "img_00746",
+    "img_01168",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00567",
+   "path": "images/img_00567.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.937,
+   "label_prob": 0.937,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01241",
+    "img_01293",
+    "img_01567",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_00786",
+   "path": "images/img_00786.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.938,
+   "label_prob": 0.938,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00038",
+    "img_00119",
+    "img_00166",
+    "img_00213",
+    "img_01123",
+    "img_01210",
+    "img_01213",
+    "img_01375"
+   ]
+  },
+  {
+   "image_id": "img_00676",
+   "path": "images/img_00676.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.938,
+   "label_prob": 0.938,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00464",
+    "img_00542",
+    "img_00990",
+    "img_01010",
+    "img_01521",
+    "img_01634"
+   ]
+  },
+  {
+   "image_id": "img_01053",
+   "path": "images/img_01053.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.938,
+   "label_prob": 0.938,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_00535",
+    "img_00681",
+    "img_01020",
+    "img_01348",
+    "img_01484",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01062",
+   "path": "images/img_01062.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.938,
+   "label_prob": 0.938,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00535",
+    "img_00675",
+    "img_00681",
+    "img_00903",
+    "img_01517",
+    "img_01697",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00872",
+   "path": "images/img_00872.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.938,
+   "label_prob": 0.938,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01380",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_00831",
+   "path": "images/img_00831.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.939,
+   "label_prob": 0.939,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00021",
+    "img_00350",
+    "img_01241",
+    "img_01293",
+    "img_01567",
+    "img_01632",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_00895",
+   "path": "images/img_00895.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.939,
+   "label_prob": 0.939,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00021",
+    "img_00350",
+    "img_01293",
+    "img_01632",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_00878",
+   "path": "images/img_00878.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.939,
+   "label_prob": 0.939,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00399",
+    "img_00535",
+    "img_00675",
+    "img_00758",
+    "img_01047",
+    "img_01077",
+    "img_01517",
+    "img_01697",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01445",
+   "path": "images/img_01445.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.939,
+   "label_prob": 0.939,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00399",
+    "img_00594",
+    "img_00677",
+    "img_01395",
+    "img_01566",
+    "img_01621"
+   ]
+  },
+  {
+   "image_id": "img_01621",
+   "path": "images/img_01621.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.939,
+   "label_prob": 0.939,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00221",
+    "img_00537",
+    "img_01042",
+    "img_01149",
+    "img_01445",
+    "img_01674"
+   ]
+  },
+  {
+   "image_id": "img_00475",
+   "path": "images/img_00475.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.939,
+   "label_prob": 0.939,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00261",
+    "img_00568",
+    "img_00609",
+    "img_00746",
+    "img_00751",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_01635",
+   "path": "images/img_01635.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.939,
+   "label_prob": 0.939,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00198",
+    "img_00204",
+    "img_00284",
+    "img_01152",
+    "img_01168",
+    "img_01269",
+    "img_01574"
+   ]
+  },
+  {
+   "image_id": "img_00120",
+   "path": "images/img_00120.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.94,
+   "label_prob": 0.94,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00706"
+   ]
+  },
+  {
+   "image_id": "img_01271",
+   "path": "images/img_01271.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.94,
+   "label_prob": 0.94,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00124",
+    "img_00331",
+    "img_00619"
+   ]
+  },
+  {
+   "image_id": "img_01322",
+   "path": "images/img_01322.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.941,
+   "label_prob": 0.941,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00052"
+   ]
+  },
+  {
+   "image_id": "img_00119",
+   "path": "images/img_00119.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.941,
+   "label_prob": 0.941,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00070",
+    "img_00148",
+    "img_00389",
+    "img_00786",
+    "img_00793",
+    "img_00835",
+    "img_01051",
+    "img_01123",
+    "img_01377"
+   ]
+  },
+  {
+   "image_id": "img_00095",
+   "path": "images/img_00095.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.941,
+   "label_prob": 0.941,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01241",
+    "img_01293",
+    "img_01567",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_00793",
+   "path": "images/img_00793.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.941,
+   "label_prob": 0.941,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00119",
+    "img_01123"
+   ]
+  },
+  {
+   "image_id": "img_00150",
+   "path": "images/img_00150.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.941,
+   "label_prob": 0.941,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00399",
+    "img_00423",
+    "img_00606",
+    "img_01047",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_00206",
+   "path": "images/img_00206.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.941,
+   "label_prob": 0.941,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_00535",
+    "img_01020",
+    "img_01074",
+    "img_01236",
+    "img_01348",
+    "img_01434",
+    "img_01484",
+    "img_01595",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00840",
+   "path": "images/img_00840.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.941,
+   "label_prob": 0.941,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00204",
+    "img_01152",
+    "img_01168",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00771",
+   "path": "images/img_00771.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.941,
+   "label_prob": 0.941,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00384"
+   ]
+  },
+  {
+   "image_id": "img_01281",
+   "path": "images/img_01281.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.942,
+   "label_prob": 0.942,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00154",
+    "img_00688",
+    "img_01137"
+   ]
+  },
+  {
+   "image_id": "img_00713",
+   "path": "images/img_00713.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.942,
+   "label_prob": 0.942,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00568",
+    "img_00609",
+    "img_00746",
+    "img_01168",
+    "img_01259",
+    "img_01269"
+   ]
+  },
+  {
+   "image_id": "img_00282",
+   "path": "images/img_00282.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.942,
+   "label_prob": 0.942,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00241",
+    "img_01020",
+    "img_01236",
+    "img_01348",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00244",
+   "path": "images/img_00244.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.942,
+   "label_prob": 0.942,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00439",
+    "img_00625",
+    "img_00766",
+    "img_00808",
+    "img_01052",
+    "img_01533"
+   ]
+  },
+  {
+   "image_id": "img_00324",
+   "path": "images/img_00324.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.942,
+   "label_prob": 0.942,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00439",
+    "img_00625",
+    "img_00808",
+    "img_01052",
+    "img_01693"
+   ]
+  },
+  {
+   "image_id": "img_00331",
+   "path": "images/img_00331.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.942,
+   "label_prob": 0.942,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01147",
+    "img_01271",
+    "img_01343",
+    "img_01459"
+   ]
+  },
+  {
+   "image_id": "img_00378",
+   "path": "images/img_00378.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.942,
+   "label_prob": 0.942,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00891"
+   ]
+  },
+  {
+   "image_id": "img_00776",
+   "path": "images/img_00776.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.942,
+   "label_prob": 0.942,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00439",
+    "img_00625",
+    "img_00766",
+    "img_00808",
+    "img_01052",
+    "img_01533"
+   ]
+  },
+  {
+   "image_id": "img_00798",
+   "path": "images/img_00798.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.942,
+   "label_prob": 0.942,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00766"
+   ]
+  },
+  {
+   "image_id": "img_01696",
+   "path": "images/img_01696.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.943,
+   "label_prob": 0.943,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00021",
+    "img_00350",
+    "img_01293",
+    "img_01632",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_01201",
+   "path": "images/img_01201.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.943,
+   "label_prob": 0.943,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00066",
+    "img_00280",
+    "img_00301",
+    "img_00347",
+    "img_00427",
+    "img_00428",
+    "img_00529",
+    "img_00567",
+    "img_00664",
+    "img_00727",
+    "img_00871",
+    "img_01247",
+    "img_01682"
+   ]
+  },
+  {
+   "image_id": "img_00893",
+   "path": "images/img_00893.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.943,
+   "label_prob": 0.943,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00535",
+    "img_00675",
+    "img_00758",
+    "img_01047",
+    "img_01077",
+    "img_01517",
+    "img_01697",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00117",
+   "path": "images/img_00117.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.943,
+   "label_prob": 0.943,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00442",
+    "img_00599",
+    "img_01020",
+    "img_01169",
+    "img_01236",
+    "img_01348",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00198",
+   "path": "images/img_00198.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.943,
+   "label_prob": 0.943,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00143",
+    "img_00309",
+    "img_00487",
+    "img_00901",
+    "img_01482",
+    "img_01635"
+   ]
+  },
+  {
+   "image_id": "img_01503",
+   "path": "images/img_01503.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.943,
+   "label_prob": 0.943,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00350",
+    "img_00423"
+   ]
+  },
+  {
+   "image_id": "img_01107",
+   "path": "images/img_01107.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.943,
+   "label_prob": 0.943,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_01020",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01393",
+   "path": "images/img_01393.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.943,
+   "label_prob": 0.943,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_01020",
+    "img_01074",
+    "img_01236",
+    "img_01348",
+    "img_01434",
+    "img_01484",
+    "img_01595",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01137",
+   "path": "images/img_01137.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.943,
+   "label_prob": 0.943,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01152",
+    "img_01168",
+    "img_01269",
+    "img_01281"
+   ]
+  },
+  {
+   "image_id": "img_00758",
+   "path": "images/img_00758.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00047",
+    "img_00231",
+    "img_00550",
+    "img_00799",
+    "img_00878",
+    "img_00893",
+    "img_01015",
+    "img_01108",
+    "img_01230",
+    "img_01695"
+   ]
+  },
+  {
+   "image_id": "img_01077",
+   "path": "images/img_01077.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00058",
+    "img_00150",
+    "img_00159",
+    "img_00287",
+    "img_00321",
+    "img_00373",
+    "img_00779",
+    "img_00836",
+    "img_00878",
+    "img_00893",
+    "img_00978",
+    "img_01108",
+    "img_01230",
+    "img_01307",
+    "img_01310",
+    "img_01506",
+    "img_01565",
+    "img_01674"
+   ]
+  },
+  {
+   "image_id": "img_00799",
+   "path": "images/img_00799.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00182",
+    "img_00535",
+    "img_00675",
+    "img_00758",
+    "img_01047",
+    "img_01517",
+    "img_01697",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01632",
+   "path": "images/img_01632.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00137",
+    "img_00831",
+    "img_00895",
+    "img_00917",
+    "img_01499",
+    "img_01676",
+    "img_01696"
+   ]
+  },
+  {
+   "image_id": "img_00477",
+   "path": "images/img_00477.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_00535",
+    "img_00681",
+    "img_01020",
+    "img_01348",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00468",
+   "path": "images/img_00468.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00201",
+    "img_00529"
+   ]
+  },
+  {
+   "image_id": "img_00428",
+   "path": "images/img_00428.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01321",
+    "img_01567",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_01712",
+   "path": "images/img_01712.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00439",
+    "img_00625",
+    "img_00766",
+    "img_00808",
+    "img_01533"
+   ]
+  },
+  {
+   "image_id": "img_01278",
+   "path": "images/img_01278.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00727"
+   ]
+  },
+  {
+   "image_id": "img_01369",
+   "path": "images/img_01369.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.944,
+   "label_prob": 0.944,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01380",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_00739",
+   "path": "images/img_00739.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00182",
+    "img_00535",
+    "img_01517",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01113",
+   "path": "images/img_01113.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00594",
+    "img_00677",
+    "img_01380",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_00906",
+   "path": "images/img_00906.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00296",
+    "img_00399",
+    "img_00423",
+    "img_01047",
+    "img_01314",
+    "img_01395",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_01111",
+   "path": "images/img_01111.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00261",
+    "img_00515",
+    "img_00609",
+    "img_00751",
+    "img_01041",
+    "img_01136",
+    "img_01257",
+    "img_01259",
+    "img_01308",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_00626",
+   "path": "images/img_00626.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00464",
+    "img_00542",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01198",
+    "img_01634"
+   ]
+  },
+  {
+   "image_id": "img_01148",
+   "path": "images/img_01148.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_00535",
+    "img_01020",
+    "img_01484",
+    "img_01517",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00246",
+   "path": "images/img_00246.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00403",
+    "img_00439",
+    "img_00625",
+    "img_00808",
+    "img_01052",
+    "img_01533",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_00322",
+   "path": "images/img_00322.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01020",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00529",
+   "path": "images/img_00529.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00468",
+    "img_01201",
+    "img_01241",
+    "img_01567",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_00727",
+   "path": "images/img_00727.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.945,
+   "label_prob": 0.945,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01241",
+    "img_01278",
+    "img_01293",
+    "img_01567",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_00162",
+   "path": "images/img_00162.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00024",
+    "img_00037",
+    "img_00160",
+    "img_00344",
+    "img_00395",
+    "img_01375",
+    "img_01418",
+    "img_01423",
+    "img_01483"
+   ]
+  },
+  {
+   "image_id": "img_01418",
+   "path": "images/img_01418.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00038",
+    "img_00162",
+    "img_00515",
+    "img_01136",
+    "img_01210",
+    "img_01375",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_00066",
+   "path": "images/img_00066.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01241",
+    "img_01567"
+   ]
+  },
+  {
+   "image_id": "img_01567",
+   "path": "images/img_01567.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00066",
+    "img_00095",
+    "img_00280",
+    "img_00301",
+    "img_00347",
+    "img_00427",
+    "img_00428",
+    "img_00529",
+    "img_00567",
+    "img_00664",
+    "img_00727",
+    "img_00831",
+    "img_00871",
+    "img_01247",
+    "img_01682"
+   ]
+  },
+  {
+   "image_id": "img_00363",
+   "path": "images/img_00363.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00423"
+   ]
+  },
+  {
+   "image_id": "img_00231",
+   "path": "images/img_00231.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_00535",
+    "img_00675",
+    "img_00681",
+    "img_00758",
+    "img_00903",
+    "img_01517",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_01478",
+   "path": "images/img_01478.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00535",
+    "img_01380",
+    "img_01484",
+    "img_01517",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00280",
+   "path": "images/img_00280.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01241",
+    "img_01567",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_00404",
+   "path": "images/img_00404.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01114"
+   ]
+  },
+  {
+   "image_id": "img_00724",
+   "path": "images/img_00724.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.946,
+   "label_prob": 0.946,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01484",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_00137",
+   "path": "images/img_00137.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00021",
+    "img_00350",
+    "img_01293",
+    "img_01632",
+    "img_01691"
+   ]
+  },
+  {
+   "image_id": "img_01483",
+   "path": "images/img_01483.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00038",
+    "img_00162",
+    "img_00166",
+    "img_00213",
+    "img_01210",
+    "img_01375"
+   ]
+  },
+  {
+   "image_id": "img_00058",
+   "path": "images/img_00058.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00350",
+    "img_00423",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_00930",
+   "path": "images/img_00930.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00090"
+   ]
+  },
+  {
+   "image_id": "img_00258",
+   "path": "images/img_00258.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00455",
+    "img_00594",
+    "img_00677",
+    "img_01380",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_00836",
+   "path": "images/img_00836.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00171",
+    "img_00399",
+    "img_00423",
+    "img_01047",
+    "img_01077",
+    "img_01314",
+    "img_01517",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_00100",
+   "path": "images/img_00100.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00442",
+    "img_00599",
+    "img_01020",
+    "img_01074",
+    "img_01169",
+    "img_01236",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00749",
+   "path": "images/img_00749.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00159",
+    "img_00779"
+   ]
+  },
+  {
+   "image_id": "img_00287",
+   "path": "images/img_00287.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00296",
+    "img_00350",
+    "img_00399",
+    "img_00423",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_00779",
+   "path": "images/img_00779.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00399",
+    "img_00423",
+    "img_00749",
+    "img_01047",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_01307",
+   "path": "images/img_01307.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00296",
+    "img_00399",
+    "img_00423",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_01565",
+   "path": "images/img_01565.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00423",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_01372",
+   "path": "images/img_01372.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00182",
+    "img_00241",
+    "img_00535",
+    "img_00681",
+    "img_01020",
+    "img_01517",
+    "img_01702",
+    "img_01730"
+   ]
+  },
+  {
+   "image_id": "img_00989",
+   "path": "images/img_00989.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00332",
+    "img_01136",
+    "img_01160",
+    "img_01415",
+    "img_01539",
+    "img_01700"
+   ]
+  },
+  {
+   "image_id": "img_00347",
+   "path": "images/img_00347.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01201",
+    "img_01241",
+    "img_01567",
+    "img_01573"
+   ]
+  },
+  {
+   "image_id": "img_00466",
+   "path": "images/img_00466.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00358",
+    "img_01114"
+   ]
+  },
+  {
+   "image_id": "img_00679",
+   "path": "images/img_00679.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.947,
+   "label_prob": 0.947,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00377",
+    "img_00599",
+    "img_00706",
+    "img_01010",
+    "img_01169",
+    "img_01198",
+    "img_01236",
+    "img_01411",
+    "img_01434",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00025",
+   "path": "images/img_00025.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.948,
+   "label_prob": 0.948,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00060",
+    "img_00296",
+    "img_00399",
+    "img_00403",
+    "img_01323"
+   ]
+  },
+  {
+   "image_id": "img_01042",
+   "path": "images/img_01042.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.948,
+   "label_prob": 0.948,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00399",
+    "img_00403",
+    "img_00594",
+    "img_01395",
+    "img_01566",
+    "img_01621"
+   ]
+  },
+  {
+   "image_id": "img_00160",
+   "path": "images/img_00160.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.948,
+   "label_prob": 0.948,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00162",
+    "img_00515",
+    "img_01136",
+    "img_01375",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_00545",
+   "path": "images/img_00545.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00021",
+    "img_00060",
+    "img_01323"
+   ]
+  },
+  {
+   "image_id": "img_00052",
+   "path": "images/img_00052.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00264",
+    "img_01322"
+   ]
+  },
+  {
+   "image_id": "img_00542",
+   "path": "images/img_00542.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00059",
+    "img_00549",
+    "img_00626",
+    "img_00676",
+    "img_00680",
+    "img_01065",
+    "img_01119",
+    "img_01255",
+    "img_01275",
+    "img_01291",
+    "img_01320",
+    "img_01359"
+   ]
+  },
+  {
+   "image_id": "img_01395",
+   "path": "images/img_01395.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00221",
+    "img_00537",
+    "img_00906",
+    "img_01042",
+    "img_01149",
+    "img_01154",
+    "img_01445",
+    "img_01576",
+    "img_01674"
+   ]
+  },
+  {
+   "image_id": "img_00157",
+   "path": "images/img_00157.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00388",
+    "img_00479",
+    "img_00723",
+    "img_01161",
+    "img_01224",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_00395",
+   "path": "images/img_00395.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00162",
+    "img_00332",
+    "img_00515",
+    "img_00751",
+    "img_01136",
+    "img_01539"
+   ]
+  },
+  {
+   "image_id": "img_00241",
+   "path": "images/img_00241.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00206",
+    "img_00231",
+    "img_00263",
+    "img_00282",
+    "img_00474",
+    "img_00477",
+    "img_00483",
+    "img_00550",
+    "img_00997",
+    "img_01053",
+    "img_01084",
+    "img_01107",
+    "img_01148",
+    "img_01372",
+    "img_01393",
+    "img_01467"
+   ]
+  },
+  {
+   "image_id": "img_01533",
+   "path": "images/img_01533.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00244",
+    "img_00246",
+    "img_00366",
+    "img_00517",
+    "img_00766",
+    "img_00776",
+    "img_01154",
+    "img_01712"
+   ]
+  },
+  {
+   "image_id": "img_01251",
+   "path": "images/img_01251.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00377",
+    "img_00442",
+    "img_00599",
+    "img_00706",
+    "img_01010",
+    "img_01020",
+    "img_01074",
+    "img_01169",
+    "img_01236",
+    "img_01348",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00490",
+   "path": "images/img_00490.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00388",
+    "img_00723",
+    "img_01161",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_00517",
+   "path": "images/img_00517.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.949,
+   "label_prob": 0.949,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00403",
+    "img_00439",
+    "img_00625",
+    "img_00766",
+    "img_00808",
+    "img_01533"
+   ]
+  },
+  {
+   "image_id": "img_01149",
+   "path": "images/img_01149.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.95,
+   "label_prob": 0.95,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00399",
+    "img_00594",
+    "img_01314",
+    "img_01395",
+    "img_01621",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_00746",
+   "path": "images/img_00746.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.95,
+   "label_prob": 0.95,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00099",
+    "img_00111",
+    "img_00113",
+    "img_00183",
+    "img_00449",
+    "img_00475",
+    "img_00479",
+    "img_00670",
+    "img_00688",
+    "img_00713",
+    "img_00723",
+    "img_00804",
+    "img_00947",
+    "img_01224",
+    "img_01259",
+    "img_01269",
+    "img_01387",
+    "img_01596",
+    "img_01640",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_00159",
+   "path": "images/img_00159.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.95,
+   "label_prob": 0.95,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00171",
+    "img_00423",
+    "img_00749",
+    "img_01077",
+    "img_01314",
+    "img_01697"
+   ]
+  },
+  {
+   "image_id": "img_01574",
+   "path": "images/img_01574.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.95,
+   "label_prob": 0.95,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00309",
+    "img_00487",
+    "img_00901",
+    "img_01254",
+    "img_01482",
+    "img_01635"
+   ]
+  },
+  {
+   "image_id": "img_01613",
+   "path": "images/img_01613.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.95,
+   "label_prob": 0.95,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00384"
+   ]
+  },
+  {
+   "image_id": "img_01348",
+   "path": "images/img_01348.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.951,
+   "label_prob": 0.951,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00117",
+    "img_00206",
+    "img_00249",
+    "img_00263",
+    "img_00282",
+    "img_00474",
+    "img_00477",
+    "img_00483",
+    "img_00662",
+    "img_00680",
+    "img_00781",
+    "img_00854",
+    "img_00997",
+    "img_01053",
+    "img_01251",
+    "img_01393",
+    "img_01400",
+    "img_01411",
+    "img_01467"
+   ]
+  },
+  {
+   "image_id": "img_01047",
+   "path": "images/img_01047.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.951,
+   "label_prob": 0.951,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00150",
+    "img_00321",
+    "img_00779",
+    "img_00799",
+    "img_00836",
+    "img_00878",
+    "img_00893",
+    "img_00906",
+    "img_01108",
+    "img_01674"
+   ]
+  },
+  {
+   "image_id": "img_00868",
+   "path": "images/img_00868.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.951,
+   "label_prob": 0.951,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00237",
+    "img_01474"
+   ]
+  },
+  {
+   "image_id": "img_00766",
+   "path": "images/img_00766.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.951,
+   "label_prob": 0.951,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00244",
+    "img_00366",
+    "img_00439",
+    "img_00517",
+    "img_00625",
+    "img_00776",
+    "img_00798",
+    "img_00808",
+    "img_01154",
+    "img_01533",
+    "img_01712"
+   ]
+  },
+  {
+   "image_id": "img_01521",
+   "path": "images/img_01521.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.951,
+   "label_prob": 0.951,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00676",
+    "img_00802",
+    "img_01119",
+    "img_01255",
+    "img_01359"
+   ]
+  },
+  {
+   "image_id": "img_00681",
+   "path": "images/img_00681.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.952,
+   "label_prob": 0.952,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00047",
+    "img_00231",
+    "img_00477",
+    "img_01053",
+    "img_01062",
+    "img_01143",
+    "img_01372",
+    "img_01695"
+   ]
+  },
+  {
+   "image_id": "img_00835",
+   "path": "images/img_00835.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.952,
+   "label_prob": 0.952,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00119"
+   ]
+  },
+  {
+   "image_id": "img_00204",
+   "path": "images/img_00204.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.952,
+   "label_prob": 0.952,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00309",
+    "img_00840",
+    "img_01635"
+   ]
+  },
+  {
+   "image_id": "img_01700",
+   "path": "images/img_01700.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.952,
+   "label_prob": 0.952,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00388",
+    "img_00857",
+    "img_00989",
+    "img_01161",
+    "img_01655",
+    "img_01673",
+    "img_01677"
+   ]
+  },
+  {
+   "image_id": "img_01677",
+   "path": "images/img_01677.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.952,
+   "label_prob": 0.952,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00515",
+    "img_00520",
+    "img_01041",
+    "img_01136",
+    "img_01257",
+    "img_01539",
+    "img_01700"
+   ]
+  },
+  {
+   "image_id": "img_01169",
+   "path": "images/img_01169.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.953,
+   "label_prob": 0.953,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00059",
+    "img_00100",
+    "img_00117",
+    "img_00249",
+    "img_00549",
+    "img_00662",
+    "img_00679",
+    "img_00680",
+    "img_00781",
+    "img_00854",
+    "img_01119",
+    "img_01251",
+    "img_01275",
+    "img_01291",
+    "img_01320",
+    "img_01411"
+   ]
+  },
+  {
+   "image_id": "img_01198",
+   "path": "images/img_01198.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.953,
+   "label_prob": 0.953,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00549",
+    "img_00626",
+    "img_00679",
+    "img_00680",
+    "img_01065",
+    "img_01119",
+    "img_01255",
+    "img_01275",
+    "img_01291",
+    "img_01320",
+    "img_01359"
+   ]
+  },
+  {
+   "image_id": "img_00442",
+   "path": "images/img_00442.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.954,
+   "label_prob": 0.954,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00100",
+    "img_00117",
+    "img_00249",
+    "img_00662",
+    "img_01251",
+    "img_01400",
+    "img_01411"
+   ]
+  },
+  {
+   "image_id": "img_00146",
+   "path": "images/img_00146.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.955,
+   "label_prob": 0.955,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00901"
+   ]
+  },
+  {
+   "image_id": "img_00332",
+   "path": "images/img_00332.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.955,
+   "label_prob": 0.955,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00395",
+    "img_00857",
+    "img_00989",
+    "img_01161",
+    "img_01415",
+    "img_01655",
+    "img_01673"
+   ]
+  },
+  {
+   "image_id": "img_01052",
+   "path": "images/img_01052.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.956,
+   "label_prob": 0.956,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00244",
+    "img_00246",
+    "img_00324",
+    "img_00366",
+    "img_00776",
+    "img_00787",
+    "img_01154",
+    "img_01576",
+    "img_01591",
+    "img_01693"
+   ]
+  },
+  {
+   "image_id": "img_00633",
+   "path": "images/img_00633.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.956,
+   "label_prob": 0.956,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00537"
+   ]
+  },
+  {
+   "image_id": "img_00957",
+   "path": "images/img_00957.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.956,
+   "label_prob": 0.956,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00723",
+    "img_01161",
+    "img_01655",
+    "img_01673"
+   ]
+  },
+  {
+   "image_id": "img_00568",
+   "path": "images/img_00568.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.957,
+   "label_prob": 0.957,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00111",
+    "img_00449",
+    "img_00475",
+    "img_00670",
+    "img_00713",
+    "img_01596"
+   ]
+  },
+  {
+   "image_id": "img_01474",
+   "path": "images/img_01474.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.958,
+   "label_prob": 0.958,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00175",
+    "img_00609",
+    "img_00868",
+    "img_01415"
+   ]
+  },
+  {
+   "image_id": "img_00808",
+   "path": "images/img_00808.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.958,
+   "label_prob": 0.958,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00244",
+    "img_00246",
+    "img_00324",
+    "img_00366",
+    "img_00517",
+    "img_00766",
+    "img_00776",
+    "img_01154",
+    "img_01712"
+   ]
+  },
+  {
+   "image_id": "img_00901",
+   "path": "images/img_00901.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.959,
+   "label_prob": 0.959,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00146",
+    "img_00198",
+    "img_00284",
+    "img_01152",
+    "img_01573",
+    "img_01574"
+   ]
+  },
+  {
+   "image_id": "img_00439",
+   "path": "images/img_00439.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.959,
+   "label_prob": 0.959,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00244",
+    "img_00246",
+    "img_00324",
+    "img_00366",
+    "img_00517",
+    "img_00766",
+    "img_00776",
+    "img_01154",
+    "img_01712"
+   ]
+  },
+  {
+   "image_id": "img_00677",
+   "path": "images/img_00677.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.96,
+   "label_prob": 0.96,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00121",
+    "img_00258",
+    "img_00537",
+    "img_01113",
+    "img_01445"
+   ]
+  },
+  {
+   "image_id": "img_01693",
+   "path": "images/img_01693.png",
+   "label": 6,
+   "model_pred": 6,
+   "model_conf": 0.961,
+   "label_prob": 0.961,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00324",
+    "img_01052",
+    "img_01591"
+   ]
+  },
+  {
+   "image_id": "img_00169",
+   "path": "images/img_00169.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.963,
+   "label_prob": 0.963,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01191"
+   ]
+  },
+  {
+   "image_id": "img_01065",
+   "path": "images/img_01065.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.964,
+   "label_prob": 0.964,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00464",
+    "img_00542",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01198",
+    "img_01634"
+   ]
+  },
+  {
+   "image_id": "img_00697",
+   "path": "images/img_00697.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.964,
+   "label_prob": 0.964,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00237"
+   ]
+  },
+  {
+   "image_id": "img_01343",
+   "path": "images/img_01343.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.964,
+   "label_prob": 0.964,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00331",
+    "img_00619"
+   ]
+  },
+  {
+   "image_id": "img_01147",
+   "path": "images/img_01147.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.965,
+   "label_prob": 0.965,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00331",
+    "img_01459"
+   ]
+  },
+  {
+   "image_id": "img_01320",
+   "path": "images/img_01320.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.966,
+   "label_prob": 0.966,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00542",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01169",
+    "img_01198",
+    "img_01236",
+    "img_01411",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_01380",
+   "path": "images/img_01380.png",
+   "label": 6,
+   "model_pred": 6,
+   "model_conf": 0.968,
+   "label_prob": 0.968,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00258",
+    "img_00297",
+    "img_00432",
+    "img_00489",
+    "img_00574",
+    "img_00730",
+    "img_00787",
+    "img_00800",
+    "img_00872",
+    "img_01113",
+    "img_01369",
+    "img_01478"
+   ]
+  },
+  {
+   "image_id": "img_00606",
+   "path": "images/img_00606.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.969,
+   "label_prob": 0.969,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00150",
+    "img_00373",
+    "img_00399",
+    "img_00978",
+    "img_01506"
+   ]
+  },
+  {
+   "image_id": "img_00148",
+   "path": "images/img_00148.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.972,
+   "label_prob": 0.972,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00119",
+    "img_00166",
+    "img_00213",
+    "img_01123"
+   ]
+  },
+  {
+   "image_id": "img_01643",
+   "path": "images/img_01643.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.973,
+   "label_prob": 0.973,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00037",
+    "img_00344"
+   ]
+  },
+  {
+   "image_id": "img_00549",
+   "path": "images/img_00549.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.979,
+   "label_prob": 0.979,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00464",
+    "img_00542",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01169",
+    "img_01198",
+    "img_01634"
+   ]
+  },
+  {
+   "image_id": "img_00483",
+   "path": "images/img_00483.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.981,
+   "label_prob": 0.981,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00241",
+    "img_01020",
+    "img_01074",
+    "img_01236",
+    "img_01348",
+    "img_01411",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_01676",
+   "path": "images/img_01676.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.983,
+   "label_prob": 0.983,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00021",
+    "img_00171",
+    "img_00296",
+    "img_00350",
+    "img_00423",
+    "img_01314",
+    "img_01632"
+   ]
+  },
+  {
+   "image_id": "img_00261",
+   "path": "images/img_00261.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.983,
+   "label_prob": 0.983,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00088",
+    "img_00388",
+    "img_00475",
+    "img_00479",
+    "img_00723",
+    "img_00869",
+    "img_01111",
+    "img_01161",
+    "img_01224",
+    "img_01259",
+    "img_01387",
+    "img_01655",
+    "img_01681"
+   ]
+  },
+  {
+   "image_id": "img_00787",
+   "path": "images/img_00787.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.984,
+   "label_prob": 0.984,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00594",
+    "img_01052",
+    "img_01380",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_00474",
+   "path": "images/img_00474.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.988,
+   "label_prob": 0.988,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00241",
+    "img_01020",
+    "img_01236",
+    "img_01348",
+    "img_01434",
+    "img_01484",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00730",
+   "path": "images/img_00730.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.988,
+   "label_prob": 0.988,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00594",
+    "img_01380",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_00060",
+   "path": "images/img_00060.png",
+   "label": 6,
+   "model_pred": 6,
+   "model_conf": 0.989,
+   "label_prob": 0.989,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00025",
+    "img_00545"
+   ]
+  },
+  {
+   "image_id": "img_00070",
+   "path": "images/img_00070.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.989,
+   "label_prob": 0.989,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00119",
+    "img_00166",
+    "img_00213",
+    "img_01123"
+   ]
+  },
+  {
+   "image_id": "img_00599",
+   "path": "images/img_00599.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.989,
+   "label_prob": 0.989,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00100",
+    "img_00117",
+    "img_00249",
+    "img_00662",
+    "img_00679",
+    "img_00781",
+    "img_01251"
+   ]
+  },
+  {
+   "image_id": "img_00688",
+   "path": "images/img_00688.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.989,
+   "label_prob": 0.989,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00609",
+    "img_00746",
+    "img_01168",
+    "img_01269",
+    "img_01281"
+   ]
+  },
+  {
+   "image_id": "img_01566",
+   "path": "images/img_01566.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.99,
+   "label_prob": 0.99,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00121",
+    "img_00221",
+    "img_00246",
+    "img_00258",
+    "img_00489",
+    "img_00730",
+    "img_00787",
+    "img_00800",
+    "img_00872",
+    "img_01042",
+    "img_01113",
+    "img_01154",
+    "img_01369",
+    "img_01445",
+    "img_01576"
+   ]
+  },
+  {
+   "image_id": "img_00377",
+   "path": "images/img_00377.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.991,
+   "label_prob": 0.991,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00059",
+    "img_00549",
+    "img_00626",
+    "img_00662",
+    "img_00676",
+    "img_00679",
+    "img_00680",
+    "img_00781",
+    "img_00802",
+    "img_00854",
+    "img_01065",
+    "img_01119",
+    "img_01251",
+    "img_01255",
+    "img_01275",
+    "img_01291",
+    "img_01320",
+    "img_01359",
+    "img_01411"
+   ]
+  },
+  {
+   "image_id": "img_00941",
+   "path": "images/img_00941.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.992,
+   "label_prob": 0.992,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00154",
+    "img_00609"
+   ]
+  },
+  {
+   "image_id": "img_00037",
+   "path": "images/img_00037.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.994,
+   "label_prob": 0.994,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00038",
+    "img_00162",
+    "img_00515",
+    "img_01041",
+    "img_01136",
+    "img_01257",
+    "img_01539",
+    "img_01643"
+   ]
+  },
+  {
+   "image_id": "img_00344",
+   "path": "images/img_00344.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.994,
+   "label_prob": 0.994,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00038",
+    "img_00162",
+    "img_00515",
+    "img_01041",
+    "img_01136",
+    "img_01257",
+    "img_01539",
+    "img_01643"
+   ]
+  },
+  {
+   "image_id": "img_01293",
+   "path": "images/img_01293.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.994,
+   "label_prob": 0.994,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00095",
+    "img_00137",
+    "img_00301",
+    "img_00567",
+    "img_00664",
+    "img_00727",
+    "img_00831",
+    "img_00895",
+    "img_00917",
+    "img_01247",
+    "img_01499",
+    "img_01696"
+   ]
+  },
+  {
+   "image_id": "img_00520",
+   "path": "images/img_00520.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.994,
+   "label_prob": 0.994,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00705",
+    "img_00999",
+    "img_01677"
+   ]
+  },
+  {
+   "image_id": "img_01576",
+   "path": "images/img_01576.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.995,
+   "label_prob": 0.995,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00403",
+    "img_00594",
+    "img_01052",
+    "img_01395",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_00432",
+   "path": "images/img_00432.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.995,
+   "label_prob": 0.995,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01380"
+   ]
+  },
+  {
+   "image_id": "img_00489",
+   "path": "images/img_00489.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.995,
+   "label_prob": 0.995,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01380",
+    "img_01566"
+   ]
+  },
+  {
+   "image_id": "img_01482",
+   "path": "images/img_01482.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.996,
+   "label_prob": 0.996,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00198",
+    "img_00284",
+    "img_01152",
+    "img_01573",
+    "img_01574"
+   ]
+  },
+  {
+   "image_id": "img_01323",
+   "path": "images/img_01323.png",
+   "label": 2,
+   "model_pred": 2,
+   "model_conf": 0.997,
+   "label_prob": 0.997,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00025",
+    "img_00545",
+    "img_00818",
+    "img_01114"
+   ]
+  },
+  {
+   "image_id": "img_00537",
+   "path": "images/img_00537.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.997,
+   "label_prob": 0.997,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00097",
+    "img_00399",
+    "img_00535",
+    "img_00594",
+    "img_00633",
+    "img_00677",
+    "img_01395",
+    "img_01517",
+    "img_01621",
+    "img_01697",
+    "img_01702"
+   ]
+  },
+  {
+   "image_id": "img_00296",
+   "path": "images/img_00296.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 0.998,
+   "label_prob": 0.998,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00025",
+    "img_00287",
+    "img_00321",
+    "img_00906",
+    "img_00917",
+    "img_01307",
+    "img_01310",
+    "img_01676"
+   ]
+  },
+  {
+   "image_id": "img_01275",
+   "path": "images/img_01275.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.998,
+   "label_prob": 0.998,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00178",
+    "img_00377",
+    "img_00542",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01169",
+    "img_01198",
+    "img_01236",
+    "img_01411"
+   ]
+  },
+  {
+   "image_id": "img_00389",
+   "path": "images/img_00389.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.999,
+   "label_prob": 0.999,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00119",
+    "img_00166",
+    "img_00213",
+    "img_01123"
+   ]
+  },
+  {
+   "image_id": "img_01051",
+   "path": "images/img_01051.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.999,
+   "label_prob": 0.999,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00119",
+    "img_00166",
+    "img_00213",
+    "img_01123"
+   ]
+  },
+  {
+   "image_id": "img_01377",
+   "path": "images/img_01377.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.999,
+   "label_prob": 0.999,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00119",
+    "img_00166",
+    "img_01123"
+   ]
+  },
+  {
+   "image_id": "img_00680",
+   "path": "images/img_00680.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.999,
+   "label_prob": 0.999,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00377",
+    "img_00542",
+    "img_00706",
+    "img_00990",
+    "img_01010",
+    "img_01169",
+    "img_01198",
+    "img_01236",
+    "img_01348",
+    "img_01411",
+    "img_01434",
+    "img_01595"
+   ]
+  },
+  {
+   "image_id": "img_00818",
+   "path": "images/img_00818.png",
+   "label": 0,
+   "model_pred": 0,
+   "model_conf": 0.999,
+   "label_prob": 0.999,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_01114",
+    "img_01323"
+   ]
+  },
+  {
+   "image_id": "img_01010",
+   "path": "images/img_01010.png",
+   "label": 5,
+   "model_pred": 5,
+   "model_conf": 1.0,
+   "label_prob": 1.0,
+   "reasons": [
+    "twin"
+   ],
+   "twins": [
+    "img_00059",
+    "img_00549",
+    "img_00626",
+    "img_00676",
+    "img_00679",
+    "img_00680",
+    "img_00781",
+    "img_00802",
+    "img_00854",
+    "img_01065",
+    "img_01119",
+    "img_01251",
+    "img_01255",
+    "img_01275",
+    "img_01291",
+    "img_01320",
+    "img_01359"
+   ]
+  }
+ ]
+}
