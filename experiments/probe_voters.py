@@ -20,6 +20,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--tag", default="")
     parser.add_argument("--size", type=int, default=224)
+    parser.add_argument("--views", nargs="+", default=list(VIEW_NAMES), choices=VIEW_NAMES)
     args = parser.parse_args()
 
     manifest = pd.read_csv(DATA / "manifest.csv")
@@ -30,7 +31,7 @@ def main():
     folds = list(StratifiedKFold(5, shuffle=True, random_state=0).split(np.zeros(len(y)), y))
 
     out = {}
-    for name in VIEW_NAMES:
+    for name in args.views:
         x = load_view(name, args.size, args.tag)
         oof = np.zeros((len(y), N_CLASSES))
         for tr, va in folds:

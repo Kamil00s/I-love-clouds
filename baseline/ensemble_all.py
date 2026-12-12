@@ -59,6 +59,8 @@ def family_mean(voters, names):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default="ensemble_all")
+    parser.add_argument("--min-f1", type=float, default=0.90)
+    parser.add_argument("--exclude", nargs="*", default=[])
     args = parser.parse_args()
 
     manifest = pd.read_csv(DATA / "manifest.csv")
@@ -66,9 +68,11 @@ def main():
     y = train.label.astype(int).to_numpy()
     hidden_ids = manifest.image_id[manifest.split.isin(["validation", "test"])].to_numpy()
     voters = collect(train.image_id.to_numpy())
+    dropped = {n: round(macro(y, v[1]), 4) for n, v in voters.items() if n in args.exclude or macro(y, v[1]) < args.min_f1}
+    voters = {n: v for n, v in voters.items() if n not in dropped}
     names = list(voters)
 
-    report = {"einzeln": {n: round(macro(y, voters[n][1]), 4) for n in names}}
+    report = {"einzeln": {n: round(macro(y, voters[n][1]), 4) for n in names}, "weggelassen": dropped}
     all_oof = [voters[n][1] for n in names]
     report["soft_vote_alle"] = round(macro(y, np.mean(all_oof, axis=0)), 4)
     report["mehrheit_alle"] = round(macro(y, majority(all_oof)), 4)

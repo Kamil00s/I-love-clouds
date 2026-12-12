@@ -37,6 +37,7 @@ def main():
     parser.add_argument("--weights", default=None, help="lokale Gewichte; ohne Angabe lädt timm sie herunter")
     parser.add_argument("--tag", default="", help="Zusatz im Dateinamen, z. B. _vitb, damit nichts überschrieben wird")
     parser.add_argument("--workers", type=int, default=4, help="Threads zum Bildladen (Server-Regel: höchstens 5 CPUs)")
+    parser.add_argument("--views", nargs="+", default=list(VIEW_NAMES), choices=VIEW_NAMES)
     args = parser.parse_args()
     if args.weights is None and args.model.startswith("vit_small_patch14_dinov2"):
         args.weights = str(ROOT / "work" / "dinov2_vits14.safetensors")
@@ -47,7 +48,7 @@ def main():
                               pretrained_cfg_overlay=overlay).eval().to(device)
     mean, std = MEAN.to(device), STD.to(device)
     manifest = pd.read_csv(DATA / "manifest.csv")
-    feats = {name: [] for name in VIEW_NAMES}
+    feats = {name: [] for name in args.views}
     heinle = []
     t0 = time.time()
     with torch.no_grad(), ThreadPoolExecutor(args.workers) as pool:
@@ -55,16 +56,17 @@ def main():
             paths = manifest.path.iloc[start:start + args.batch]
             prepared = list(pool.map(lambda p: prepare(p, args.size), paths))
             heinle.extend(h for _, h in prepared)
-            for name in VIEW_NAMES:
+            for name in args.views:
                 batch = torch.from_numpy(np.stack([v[name] for v, _ in prepared])).permute(0, 3, 1, 2).float().to(device) / 255.0
                 batch = (batch - mean) / std
-                per_view = [embed(model, view) for view in dihedral_views(batch)]
+                with torch.autocast(device, dtype=torch.bfloat16, enabled=device == "cuda"):
+                    per_view = [embed(model, view).float() for view in dihedral_views(batch)]
                 feats[name].append(torch.stack(per_view, dim=1).half().cpu().numpy())
             if start % 160 == 0:
                 print(f"{start}/{len(manifest)} nach {time.time() - t0:.0f}s", flush=True)
 
     OUT.mkdir(parents=True, exist_ok=True)
-    for name in VIEW_NAMES:
+    for name in args.views:
         np.save(OUT / f"feat_{name}_{args.size}{args.tag}.npy", np.concatenate(feats[name]))
     np.save(OUT / "heinle.npy", np.stack(heinle))
     (OUT / "ids.json").write_text(json.dumps(manifest.image_id.tolist()))
