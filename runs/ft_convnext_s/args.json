@@ -1,0 +1,14 @@
+{
+ "data": "skyclass-dataset",
+ "out": "runs/ft_convnext_s",
+ "model": "convnext_small.fb_in22k_ft_in1k_384",
+ "size": 448,
+ "epochs": 30,
+ "bs": 16,
+ "lr": 0.0001,
+ "layer_decay": 0.8,
+ "folds": "0,1,2,3,4",
+ "max_steps": 0,
+ "label_fixes": "runs/label_fixes.csv",
+ "pseudo": "runs/pseudo_labels.csv"
+}

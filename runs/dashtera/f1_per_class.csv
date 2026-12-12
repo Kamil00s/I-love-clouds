@@ -1,0 +1,8 @@
+cloud class,Frozen features + LogReg,DINOv2-B fine-tune
+Clear sky,96.2,96.0
+Cumulonimbus / Nimbostratus,92.4,84.7
+Cumulus,88.2,90.1
+Stratocumulus / Altostratus,93.8,94.5
+Stratus,92.1,91.2
+Cirrostratus / Cirrus,93.9,91.7
+Altocumulus / Cirrocumulus,85.0,83.1

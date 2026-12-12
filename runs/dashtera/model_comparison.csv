@@ -1,0 +1,5 @@
+model,cross-validation accuracy %,cross-validation macro-F1 %,validation leaderboard macro-F1 %
+Frozen features + LogReg,93.0,91.7,
+DINOv2-B fine-tune,92.4,90.2,
+Ensemble v1 (baseline + DINOv2),94.2,93.0,95.79
+Ensemble v2 (+ ConvNeXt fold 1),,,95.91

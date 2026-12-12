@@ -19,6 +19,7 @@ ap.add_argument("--data", required=True)
 ap.add_argument("--runs", required=True)
 ap.add_argument("--out", required=True)
 ap.add_argument("--label_fixes")
+ap.add_argument("--allow_partial", action="store_true", help="also use runs where only some folds are done")
 a = ap.parse_args()
 
 rows = list(csv.DictReader(open(f"{a.data}/manifest.csv")))
@@ -40,7 +41,11 @@ for run in sorted(glob.glob(f"{a.runs}/ft_*/")):
     if all(os.path.exists(f) for f in fs):
         models[os.path.basename(run.rstrip("/"))] = np.mean([np.load(f) for f in fs], 0)
     elif any(os.path.exists(f) for f in fs):
-        print(f"skipping {run}: not all 5 folds done")
+        done = [f for f in fs if os.path.exists(f)]
+        if a.allow_partial:
+            models[f"{os.path.basename(run.rstrip('/'))} ({len(done)}/5 folds)"] = np.mean([np.load(f) for f in done], 0)
+        else:
+            print(f"skipping {run}: only {len(done)}/5 folds done (use --allow_partial)")
 
 P = np.mean(list(models.values()), 0)
 pred = P.argmax(1)

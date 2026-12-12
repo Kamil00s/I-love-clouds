@@ -1,0 +1,195 @@
+waiting for tmux session skyclass-ft to finish (16:27)
+skyclass-ft finished (16:27)
+models: baseline, ft_dinov2b (5 folds)
+352 unlabeled images; all models agree on 316; selected 230 with confidence >= 0.9
+selected per class: {'0 Clear sky': 39, '1 Cumulonimbus / Nimbostratus': 12, '2 Cumulus': 23, '3 Stratocumulus / Altostratus': 79, '4 Stratus': 36, '5 Cirrostratus / Cirrus': 33, '6 Altocumulus / Cirrocumulus': 8}
+  at threshold 0.8: 281 images
+  at threshold 0.9: 230 images
+  at threshold 0.95: 51 images
+  at threshold 0.98: 2 images
+wrote runs/pseudo_labels.csv
+smoke test (16:28)
+=== fold 0: train 1104 + 222 pseudo  check 277 ===
+fold 0 ep  1/1 loss 1.373 check acc 0.267 F1 0.177 36s  peak 2.4GB
+smoke test ok; starting full ConvNeXt run (16:29)
+label fixes applied: 32 changed, 0 dropped
+pseudo-labeled images available: 230
+images cached (1733, 448, 448, 3) in 1s
+
+=== fold 0: train 1104 + 222 pseudo  check 277 ===
+fold 0 ep  1/30 loss 1.384 check acc 0.271 F1 0.182 36s  peak 2.4GB
+fold 0 ep  2/30 loss 0.837 check acc 0.495 F1 0.418 35s  peak 2.4GB
+fold 0 ep  3/30 loss 0.811 check acc 0.838 F1 0.792 35s  peak 2.4GB
+fold 0 ep  4/30 loss 0.768 check acc 0.877 F1 0.851 35s  peak 2.4GB
+fold 0 ep  5/30 loss 0.714 check acc 0.928 F1 0.917 35s  peak 2.4GB
+fold 0 ep  6/30 loss 0.697 check acc 0.939 F1 0.933 35s  peak 2.4GB
+fold 0 ep  7/30 loss 0.693 check acc 0.946 F1 0.935 35s  peak 2.4GB
+fold 0 ep  8/30 loss 0.691 check acc 0.953 F1 0.941 35s  peak 2.4GB
+fold 0 ep  9/30 loss 0.652 check acc 0.960 F1 0.949 35s  peak 2.4GB
+fold 0 ep 10/30 loss 0.627 check acc 0.960 F1 0.949 35s  peak 2.4GB
+fold 0 ep 11/30 loss 0.646 check acc 0.964 F1 0.957 36s  peak 2.4GB
+fold 0 ep 12/30 loss 0.613 check acc 0.964 F1 0.957 35s  peak 2.4GB
+fold 0 ep 13/30 loss 0.603 check acc 0.957 F1 0.950 35s  peak 2.4GB
+fold 0 ep 14/30 loss 0.610 check acc 0.960 F1 0.954 35s  peak 2.4GB
+fold 0 ep 15/30 loss 0.592 check acc 0.968 F1 0.957 35s  peak 2.4GB
+fold 0 ep 16/30 loss 0.571 check acc 0.975 F1 0.963 35s  peak 2.4GB
+fold 0 ep 17/30 loss 0.568 check acc 0.968 F1 0.951 35s  peak 2.4GB
+fold 0 ep 18/30 loss 0.555 check acc 0.968 F1 0.951 35s  peak 2.4GB
+fold 0 ep 19/30 loss 0.572 check acc 0.968 F1 0.951 35s  peak 2.4GB
+fold 0 ep 20/30 loss 0.567 check acc 0.968 F1 0.951 35s  peak 2.4GB
+fold 0 ep 21/30 loss 0.551 check acc 0.968 F1 0.951 35s  peak 2.4GB
+fold 0 ep 22/30 loss 0.551 check acc 0.960 F1 0.944 35s  peak 2.4GB
+fold 0 ep 23/30 loss 0.553 check acc 0.957 F1 0.942 35s  peak 2.4GB
+fold 0 ep 24/30 loss 0.552 check acc 0.957 F1 0.942 35s  peak 2.4GB
+fold 0 ep 25/30 loss 0.548 check acc 0.957 F1 0.942 35s  peak 2.4GB
+fold 0 ep 26/30 loss 0.549 check acc 0.957 F1 0.942 35s  peak 2.4GB
+fold 0 ep 27/30 loss 0.544 check acc 0.957 F1 0.942 35s  peak 2.4GB
+fold 0 ep 28/30 loss 0.552 check acc 0.957 F1 0.942 35s  peak 2.4GB
+fold 0 ep 29/30 loss 0.547 check acc 0.960 F1 0.950 35s  peak 2.4GB
+fold 0 ep 30/30 loss 0.543 check acc 0.960 F1 0.950 35s  peak 2.4GB
+fold 0 final (EMA, 8x TTA): acc 0.9603 F1 0.9432
+
+=== fold 1: train 1105 + 221 pseudo  check 276 ===
+fold 1 ep  1/30 loss 1.421 check acc 0.217 F1 0.135 35s  peak 2.5GB
+fold 1 ep  2/30 loss 0.861 check acc 0.457 F1 0.397 35s  peak 2.5GB
+fold 1 ep  3/30 loss 0.815 check acc 0.779 F1 0.755 35s  peak 2.5GB
+fold 1 ep  4/30 loss 0.746 check acc 0.888 F1 0.861 35s  peak 2.5GB
+fold 1 ep  5/30 loss 0.748 check acc 0.917 F1 0.905 35s  peak 2.5GB
+fold 1 ep  6/30 loss 0.707 check acc 0.913 F1 0.901 35s  peak 2.5GB
+fold 1 ep  7/30 loss 0.695 check acc 0.913 F1 0.901 35s  peak 2.5GB
+fold 1 ep  8/30 loss 0.681 check acc 0.920 F1 0.912 35s  peak 2.5GB
+fold 1 ep  9/30 loss 0.663 check acc 0.931 F1 0.920 35s  peak 2.5GB
+fold 1 ep 10/30 loss 0.665 check acc 0.931 F1 0.919 35s  peak 2.5GB
+fold 1 ep 11/30 loss 0.642 check acc 0.938 F1 0.925 35s  peak 2.5GB
+fold 1 ep 12/30 loss 0.623 check acc 0.938 F1 0.930 35s  peak 2.5GB
+fold 1 ep 13/30 loss 0.621 check acc 0.931 F1 0.916 35s  peak 2.5GB
+fold 1 ep 14/30 loss 0.601 check acc 0.935 F1 0.919 35s  peak 2.5GB
+fold 1 ep 15/30 loss 0.604 check acc 0.935 F1 0.919 35s  peak 2.5GB
+fold 1 ep 16/30 loss 0.593 check acc 0.938 F1 0.919 35s  peak 2.5GB
+fold 1 ep 17/30 loss 0.587 check acc 0.938 F1 0.916 35s  peak 2.5GB
+fold 1 ep 18/30 loss 0.591 check acc 0.938 F1 0.916 35s  peak 2.5GB
+fold 1 ep 19/30 loss 0.566 check acc 0.938 F1 0.916 35s  peak 2.5GB
+fold 1 ep 20/30 loss 0.559 check acc 0.942 F1 0.923 35s  peak 2.5GB
+fold 1 ep 21/30 loss 0.557 check acc 0.946 F1 0.928 35s  peak 2.5GB
+fold 1 ep 22/30 loss 0.549 check acc 0.946 F1 0.928 35s  peak 2.5GB
+fold 1 ep 23/30 loss 0.550 check acc 0.946 F1 0.928 35s  peak 2.5GB
+fold 1 ep 24/30 loss 0.549 check acc 0.949 F1 0.932 35s  peak 2.5GB
+fold 1 ep 25/30 loss 0.549 check acc 0.949 F1 0.932 35s  peak 2.5GB
+fold 1 ep 26/30 loss 0.550 check acc 0.949 F1 0.932 35s  peak 2.5GB
+fold 1 ep 27/30 loss 0.551 check acc 0.949 F1 0.932 35s  peak 2.5GB
+fold 1 ep 28/30 loss 0.555 check acc 0.949 F1 0.932 35s  peak 2.5GB
+fold 1 ep 29/30 loss 0.546 check acc 0.949 F1 0.932 35s  peak 2.5GB
+fold 1 ep 30/30 loss 0.550 check acc 0.949 F1 0.932 35s  peak 2.5GB
+fold 1 final (EMA, 8x TTA): acc 0.9457 F1 0.9277
+
+=== fold 2: train 1105 + 220 pseudo  check 276 ===
+fold 2 ep  1/30 loss 1.509 check acc 0.319 F1 0.143 35s  peak 2.5GB
+fold 2 ep  2/30 loss 0.889 check acc 0.475 F1 0.331 36s  peak 2.5GB
+fold 2 ep  3/30 loss 0.845 check acc 0.783 F1 0.700 35s  peak 2.5GB
+fold 2 ep  4/30 loss 0.777 check acc 0.891 F1 0.874 35s  peak 2.5GB
+fold 2 ep  5/30 loss 0.717 check acc 0.909 F1 0.887 35s  peak 2.5GB
+fold 2 ep  6/30 loss 0.713 check acc 0.935 F1 0.914 35s  peak 2.5GB
+fold 2 ep  7/30 loss 0.688 check acc 0.946 F1 0.923 35s  peak 2.5GB
+fold 2 ep  8/30 loss 0.667 check acc 0.946 F1 0.923 35s  peak 2.5GB
+fold 2 ep  9/30 loss 0.675 check acc 0.957 F1 0.935 35s  peak 2.5GB
+fold 2 ep 10/30 loss 0.676 check acc 0.964 F1 0.949 35s  peak 2.5GB
+fold 2 ep 11/30 loss 0.643 check acc 0.967 F1 0.956 35s  peak 2.5GB
+fold 2 ep 12/30 loss 0.622 check acc 0.967 F1 0.961 35s  peak 2.5GB
+fold 2 ep 13/30 loss 0.600 check acc 0.971 F1 0.967 35s  peak 2.5GB
+fold 2 ep 14/30 loss 0.612 check acc 0.967 F1 0.963 36s  peak 2.5GB
+fold 2 ep 15/30 loss 0.594 check acc 0.967 F1 0.963 35s  peak 2.5GB
+fold 2 ep 16/30 loss 0.577 check acc 0.964 F1 0.958 35s  peak 2.5GB
+fold 2 ep 17/30 loss 0.582 check acc 0.957 F1 0.944 35s  peak 2.5GB
+fold 2 ep 18/30 loss 0.563 check acc 0.957 F1 0.944 35s  peak 2.5GB
+fold 2 ep 19/30 loss 0.571 check acc 0.960 F1 0.950 35s  peak 2.5GB
+fold 2 ep 20/30 loss 0.566 check acc 0.960 F1 0.950 35s  peak 2.5GB
+fold 2 ep 21/30 loss 0.554 check acc 0.964 F1 0.957 35s  peak 2.5GB
+fold 2 ep 22/30 loss 0.563 check acc 0.964 F1 0.957 36s  peak 2.5GB
+fold 2 ep 23/30 loss 0.557 check acc 0.964 F1 0.957 35s  peak 2.5GB
+fold 2 ep 24/30 loss 0.551 check acc 0.964 F1 0.957 35s  peak 2.5GB
+fold 2 ep 25/30 loss 0.555 check acc 0.964 F1 0.957 35s  peak 2.5GB
+fold 2 ep 26/30 loss 0.551 check acc 0.964 F1 0.957 35s  peak 2.5GB
+fold 2 ep 27/30 loss 0.550 check acc 0.964 F1 0.957 35s  peak 2.5GB
+fold 2 ep 28/30 loss 0.542 check acc 0.964 F1 0.957 35s  peak 2.5GB
+fold 2 ep 29/30 loss 0.550 check acc 0.964 F1 0.957 35s  peak 2.5GB
+fold 2 ep 30/30 loss 0.550 check acc 0.964 F1 0.957 35s  peak 2.5GB
+fold 2 final (EMA, 8x TTA): acc 0.9529 F1 0.9433
+
+=== fold 3: train 1105 + 219 pseudo  check 276 ===
+fold 3 ep  1/30 loss 1.484 check acc 0.152 F1 0.095 35s  peak 2.5GB
+fold 3 ep  2/30 loss 0.857 check acc 0.489 F1 0.418 35s  peak 2.5GB
+fold 3 ep  3/30 loss 0.803 check acc 0.736 F1 0.700 35s  peak 2.5GB
+fold 3 ep  4/30 loss 0.736 check acc 0.812 F1 0.784 35s  peak 2.5GB
+fold 3 ep  5/30 loss 0.724 check acc 0.855 F1 0.850 35s  peak 2.5GB
+fold 3 ep  6/30 loss 0.724 check acc 0.870 F1 0.865 35s  peak 2.5GB
+fold 3 ep  7/30 loss 0.670 check acc 0.888 F1 0.883 35s  peak 2.5GB
+fold 3 ep  8/30 loss 0.666 check acc 0.895 F1 0.897 35s  peak 2.5GB
+fold 3 ep  9/30 loss 0.679 check acc 0.909 F1 0.900 35s  peak 2.5GB
+fold 3 ep 10/30 loss 0.638 check acc 0.909 F1 0.901 35s  peak 2.5GB
+fold 3 ep 11/30 loss 0.625 check acc 0.909 F1 0.902 35s  peak 2.5GB
+fold 3 ep 12/30 loss 0.617 check acc 0.913 F1 0.905 35s  peak 2.5GB
+fold 3 ep 13/30 loss 0.595 check acc 0.917 F1 0.908 35s  peak 2.5GB
+fold 3 ep 14/30 loss 0.620 check acc 0.917 F1 0.913 35s  peak 2.5GB
+fold 3 ep 15/30 loss 0.585 check acc 0.920 F1 0.915 35s  peak 2.5GB
+fold 3 ep 16/30 loss 0.589 check acc 0.924 F1 0.917 36s  peak 2.5GB
+fold 3 ep 17/30 loss 0.570 check acc 0.920 F1 0.915 35s  peak 2.5GB
+fold 3 ep 18/30 loss 0.581 check acc 0.924 F1 0.919 36s  peak 2.5GB
+fold 3 ep 19/30 loss 0.560 check acc 0.931 F1 0.924 36s  peak 2.5GB
+fold 3 ep 20/30 loss 0.561 check acc 0.931 F1 0.924 35s  peak 2.5GB
+fold 3 ep 21/30 loss 0.557 check acc 0.935 F1 0.926 36s  peak 2.5GB
+fold 3 ep 22/30 loss 0.559 check acc 0.935 F1 0.926 36s  peak 2.5GB
+fold 3 ep 23/30 loss 0.552 check acc 0.931 F1 0.923 36s  peak 2.5GB
+fold 3 ep 24/30 loss 0.553 check acc 0.931 F1 0.923 35s  peak 2.5GB
+fold 3 ep 25/30 loss 0.553 check acc 0.928 F1 0.920 35s  peak 2.5GB
+fold 3 ep 26/30 loss 0.550 check acc 0.924 F1 0.915 35s  peak 2.5GB
+fold 3 ep 27/30 loss 0.551 check acc 0.924 F1 0.915 35s  peak 2.5GB
+fold 3 ep 28/30 loss 0.548 check acc 0.924 F1 0.915 35s  peak 2.5GB
+fold 3 ep 29/30 loss 0.548 check acc 0.924 F1 0.915 35s  peak 2.5GB
+fold 3 ep 30/30 loss 0.551 check acc 0.924 F1 0.916 35s  peak 2.5GB
+fold 3 final (EMA, 8x TTA): acc 0.9312 F1 0.9272
+
+=== fold 4: train 1105 + 220 pseudo  check 276 ===
+fold 4 ep  1/30 loss 1.467 check acc 0.076 F1 0.071 35s  peak 2.5GB
+fold 4 ep  2/30 loss 0.857 check acc 0.283 F1 0.303 35s  peak 2.5GB
+fold 4 ep  3/30 loss 0.820 check acc 0.746 F1 0.742 35s  peak 2.5GB
+fold 4 ep  4/30 loss 0.761 check acc 0.859 F1 0.859 35s  peak 2.5GB
+fold 4 ep  5/30 loss 0.724 check acc 0.909 F1 0.899 35s  peak 2.5GB
+fold 4 ep  6/30 loss 0.695 check acc 0.928 F1 0.915 35s  peak 2.5GB
+fold 4 ep  7/30 loss 0.696 check acc 0.928 F1 0.915 35s  peak 2.5GB
+fold 4 ep  8/30 loss 0.672 check acc 0.942 F1 0.932 35s  peak 2.5GB
+fold 4 ep  9/30 loss 0.643 check acc 0.946 F1 0.935 35s  peak 2.5GB
+fold 4 ep 10/30 loss 0.639 check acc 0.949 F1 0.938 35s  peak 2.5GB
+fold 4 ep 11/30 loss 0.629 check acc 0.949 F1 0.936 35s  peak 2.5GB
+fold 4 ep 12/30 loss 0.639 check acc 0.953 F1 0.939 35s  peak 2.5GB
+fold 4 ep 13/30 loss 0.624 check acc 0.953 F1 0.939 35s  peak 2.5GB
+fold 4 ep 14/30 loss 0.606 check acc 0.957 F1 0.942 35s  peak 2.5GB
+fold 4 ep 15/30 loss 0.596 check acc 0.953 F1 0.936 35s  peak 2.5GB
+fold 4 ep 16/30 loss 0.590 check acc 0.953 F1 0.936 35s  peak 2.5GB
+fold 4 ep 17/30 loss 0.575 check acc 0.953 F1 0.936 35s  peak 2.5GB
+fold 4 ep 18/30 loss 0.569 check acc 0.953 F1 0.936 35s  peak 2.5GB
+fold 4 ep 19/30 loss 0.565 check acc 0.953 F1 0.936 35s  peak 2.5GB
+fold 4 ep 20/30 loss 0.554 check acc 0.953 F1 0.936 36s  peak 2.5GB
+fold 4 ep 21/30 loss 0.560 check acc 0.953 F1 0.936 35s  peak 2.5GB
+fold 4 ep 22/30 loss 0.554 check acc 0.953 F1 0.936 35s  peak 2.5GB
+fold 4 ep 23/30 loss 0.549 check acc 0.949 F1 0.932 36s  peak 2.5GB
+fold 4 ep 24/30 loss 0.547 check acc 0.953 F1 0.938 35s  peak 2.5GB
+fold 4 ep 25/30 loss 0.553 check acc 0.953 F1 0.938 36s  peak 2.5GB
+fold 4 ep 26/30 loss 0.549 check acc 0.957 F1 0.943 35s  peak 2.5GB
+fold 4 ep 27/30 loss 0.548 check acc 0.957 F1 0.943 36s  peak 2.5GB
+fold 4 ep 28/30 loss 0.548 check acc 0.957 F1 0.943 36s  peak 2.5GB
+fold 4 ep 29/30 loss 0.547 check acc 0.957 F1 0.943 36s  peak 2.5GB
+fold 4 ep 30/30 loss 0.551 check acc 0.953 F1 0.940 36s  peak 2.5GB
+fold 4 final (EMA, 8x TTA): acc 0.9493 F1 0.9321
+
+=== 5-fold CV: acc 0.9479  macro F1 0.9345 ===
+per-class F1 {'Clear sky': 0.972, 'Cumulonimbus / Nimbostratus': 0.899, 'Cumulus': 0.916, 'Stratocumulus / Altostratus': 0.964, 'Stratus': 0.938, 'Cirrostratus / Cirrus': 0.941, 'Altocumulus / Cirrocumulus': 0.912}
+confusion:
+  0 [223, 0, 0, 0, 0, 3, 0]
+  1 [0, 58, 0, 1, 8, 0, 0]
+  2 [3, 0, 120, 2, 0, 4, 0]
+  3 [0, 0, 5, 458, 10, 0, 6]
+  4 [0, 4, 0, 6, 211, 0, 0]
+  5 [7, 0, 8, 0, 0, 182, 1]
+  6 [0, 0, 0, 4, 0, 0, 57]
+wrote runs/ft_convnext_s/submission.csv
+ConvNeXt run finished (18:00)

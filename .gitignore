@@ -243,3 +243,7 @@ __marimo__/
 /images/
 /manifest.csv
 /classes.json
+
+# LightningChart license key and the dashboard HTML that embeds it
+.lightningchart_key
+runs/lc_dashboard.html

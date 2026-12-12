@@ -1,0 +1,8 @@
+true class \ predicted,Clear sky,Cumulonimbus / Nimbostratus,Cumulus,Stratocumulus / Altostratus,Stratus,Cirrostratus / Cirrus,Altocumulus / Cirrocumulus
+Clear sky,218,0,1,0,0,4,0
+Cumulonimbus / Nimbostratus,0,61,0,0,3,0,0
+Cumulus,3,0,108,3,0,4,0
+Stratocumulus / Altostratus,0,1,14,446,20,0,10
+Stratus,0,6,0,6,204,0,0
+Cirrostratus / Cirrus,9,0,4,0,0,193,3
+Altocumulus / Cirrocumulus,0,0,0,5,0,1,54
