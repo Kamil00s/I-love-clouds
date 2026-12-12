@@ -30,7 +30,7 @@ so that only the preprocessing changes.
 
 ## Preprocessing
 
-From the repository root, install Pillow 9.1 or newer in your Python environment
+From the repository root, install the packages in `requirements.txt`
 and run the default command. The second command builds an optional comparison set.
 
 ```sh
@@ -44,6 +44,33 @@ pixels onto black and resizes the full square. The optional command masks the
 outer 5% of the radius and writes to `rgb_384_trim5/`. Rerunning the same
 settings replaces that version. Each version includes the original manifest,
 class names and submission template. Generated files are ignored by Git.
+
+### Sun, obstruction and cloud-map options
+
+```sh
+python src/preprocessing.py --sun-mask --static-mask --cloud-map --preview 8
+```
+
+This writes `data/processed/rgb_384_trim0_sun_static/`. The flags can be used
+separately and the folder name lists the ones used.
+
+| Flag | Effect |
+|---|---|
+| `--sun-mask` | Covers the sun and its glare with a black disk. The sun is the largest smooth, saturated blob, and it is masked only when the sky beyond the glare is partly blue, so overcast images are left alone. |
+| `--static-mask` | Blacks out the rod and mast that appear in every image, found from the mean of the whole dataset. |
+| `--cloud-map` | Saves a grayscale cloudiness map per image under `cloud/images/` from the red/blue ratio (black = blue sky, white = cloud). |
+| `--preview K` | Saves `preview.png` with K before/after pairs. `mask_stats.csv` lists the masked share of each image. |
+
+Train with the cloud map as a 4th input channel:
+
+```sh
+.venv/bin/python train_clouds.py --data-dir data/processed/rgb_384_trim0_sun_static \
+  --cloud-channel --output-dir cloud-model/r18_sunstatic_cloud
+```
+
+`preprocessing.ipynb` walks through each step and checks whether the cloud map
+separates clear sky from skies with a few clouds. Run it after building the
+folder above, and restart the kernel after changing `src/preprocessing.py`.
 
 To use the baseline in the starter notebook, set
 `DATA_DIR = Path.cwd() / "data/processed/rgb_384_trim0"` before reading the

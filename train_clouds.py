@@ -22,8 +22,9 @@ MODELS = {
 
 
 class SkyImages(Dataset):
-    def __init__(self, data_dir, rows, image_size, augment=False):
+    def __init__(self, data_dir, rows, image_size, augment=False, cloud_channel=False):
         self.images = []
+        self.clouds = []
         for row in rows:
             with Image.open(data_dir / row["path"]) as source:
                 # Composite the area outside the fisheye view onto black.
@@ -31,6 +32,11 @@ class SkyImages(Dataset):
                 rgb = Image.new("RGB", rgba.size)
                 rgb.paste(rgba, mask=rgba.getchannel("A"))
                 self.images.append(rgb.resize((image_size, image_size), Image.Resampling.BILINEAR))
+            if cloud_channel:
+                # Red/blue cloudiness map from `src/preprocessing.py --cloud-map`.
+                with Image.open(data_dir / "cloud" / row["path"]) as source:
+                    cloud = source.convert("L").resize((image_size, image_size), Image.Resampling.BILINEAR)
+                self.clouds.append(cloud)
         self.targets = [int(row["label"]) if row["label"] else -1 for row in rows]
         self.augment = augment
         self.jitter = transforms.ColorJitter(brightness=0.15, contrast=0.15, saturation=0.10)
@@ -44,22 +50,42 @@ class SkyImages(Dataset):
 
     def __getitem__(self, index):
         image = self.images[index]
+        cloud = self.clouds[index] if self.clouds else None
         if self.augment:
             rotation = random.choice((
                 None, Image.Transpose.ROTATE_90, Image.Transpose.ROTATE_180,
                 Image.Transpose.ROTATE_270,
             ))
-            if rotation is not None:
-                image = image.transpose(rotation)
-            if random.random() < 0.5:
-                image = image.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+            flip = random.random() < 0.5
+
+            def move(picture):
+                # Apply the same rotation and flip to the photo and its cloud map.
+                if rotation is not None:
+                    picture = picture.transpose(rotation)
+                return picture.transpose(Image.Transpose.FLIP_LEFT_RIGHT) if flip else picture
+
+            image = move(image)
+            cloud = move(cloud) if cloud is not None else None
+            # Colour jitter changes RGB only; the cloud map keeps its meaning.
             image = self.jitter(image)
-        return self.transform(image), self.targets[index]
+        tensor = self.transform(image)
+        if cloud is not None:
+            cloud_tensor = (transforms.functional.to_tensor(cloud) - 0.5) / 0.5
+            tensor = torch.cat([tensor, cloud_tensor])
+        return tensor, self.targets[index]
 
 
-def build_model(architecture, num_classes, pretrained):
+def build_model(architecture, num_classes, pretrained, cloud_channel=False):
     constructor, weights = MODELS[architecture]
     model = constructor(weights=weights if pretrained else None)
+    if cloud_channel:
+        # Add a 4th input channel. Keep the pretrained RGB filters and start the new
+        # channel from their average, so the network begins close to the RGB model.
+        old = model.conv1
+        model.conv1 = nn.Conv2d(4, old.out_channels, old.kernel_size, old.stride, old.padding, bias=False)
+        with torch.no_grad():
+            model.conv1.weight[:, :3] = old.weight
+            model.conv1.weight[:, 3:] = old.weight.mean(dim=1, keepdim=True)
     model.fc = nn.Sequential(nn.Dropout(0.20), nn.Linear(model.fc.in_features, num_classes))
     return model
 
@@ -86,6 +112,7 @@ def save_checkpoint(path, model, args, classes):
         "model_state": model.state_dict(),
         "classes": classes,
         "image_size": args.image_size,
+        "cloud_channel": args.cloud_channel,
     }, temporary)
     temporary.replace(path)
 
@@ -96,13 +123,15 @@ def train(args, classes, rows, device):
         train_rows, holdout_rows = train_test_split(
             rows, test_size=0.20, random_state=args.seed, stratify=[row["label"] for row in rows],
         )
-        holdout = SkyImages(args.data_dir, holdout_rows, args.image_size)
+        holdout = SkyImages(args.data_dir, holdout_rows, args.image_size, cloud_channel=args.cloud_channel)
         holdout_loader = DataLoader(holdout, batch_size=args.batch_size)
 
-    train_images = SkyImages(args.data_dir, train_rows, args.image_size, augment=True)
+    train_images = SkyImages(args.data_dir, train_rows, args.image_size, augment=True,
+                             cloud_channel=args.cloud_channel)
     train_loader = DataLoader(train_images, batch_size=args.batch_size, shuffle=True)
 
-    model = build_model(args.architecture, len(classes), pretrained=True).to(device)
+    model = build_model(args.architecture, len(classes), pretrained=True,
+                        cloud_channel=args.cloud_channel).to(device)
     class_ids = list(range(len(classes)))
     counts = torch.bincount(torch.tensor(train_images.targets), minlength=len(classes))
     weights = counts.float().rsqrt()
@@ -168,6 +197,7 @@ def train(args, classes, rows, device):
 
     metrics = {
         "architecture": args.architecture,
+        "cloud_channel": args.cloud_channel,
         "seed": args.seed,
         "training_images": len(train_images),
         "holdout_images": holdout_count,
@@ -198,10 +228,12 @@ def write_submission(args, checkpoint_path, classes, hidden_rows, device):
     checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
     if checkpoint["classes"] != classes:
         raise ValueError("The checkpoint's class order differs from classes.json.")
-    model = build_model(checkpoint.get("architecture", "resnet18"), len(classes), pretrained=False)
+    cloud_channel = checkpoint.get("cloud_channel", False)
+    model = build_model(checkpoint.get("architecture", "resnet18"), len(classes), pretrained=False,
+                        cloud_channel=cloud_channel)
     model.load_state_dict(checkpoint["model_state"])
     model.to(device)
-    images = SkyImages(args.data_dir, hidden_rows, checkpoint["image_size"])
+    images = SkyImages(args.data_dir, hidden_rows, checkpoint["image_size"], cloud_channel=cloud_channel)
     predictions = predict(model, DataLoader(images, batch_size=args.batch_size), device)
     output = args.output_dir / "submission.csv"
     with output.open("w", newline="") as file:
@@ -221,6 +253,8 @@ def main():
     parser.add_argument("--epochs", type=int, default=12)
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--image-size", type=int, default=224)
+    parser.add_argument("--cloud-channel", action="store_true",
+                        help="Add the red/blue cloud map (data-dir/cloud/, from preprocessing --cloud-map) as a 4th input channel.")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--device", choices=("auto", "cuda", "mps", "cpu"), default="auto")
     args = parser.parse_args()
