@@ -1,3 +1,5 @@
+# Mit OpenAI Codex erstellt.
+# RGB-Bilder verlustfrei speichern und die vorgegebenen Datensplits beibehalten.
 """Build a lossless RGB dataset while preserving the original SkyClass splits."""
 
 import argparse
