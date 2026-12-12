@@ -1,0 +1,12 @@
+{
+ "data": "skyclass-dataset",
+ "out": "runs/ft_dinov2b",
+ "model": "vit_base_patch14_dinov2.lvd142m",
+ "size": 448,
+ "epochs": 30,
+ "bs": 16,
+ "lr": 5e-05,
+ "layer_decay": 0.75,
+ "folds": "0,1,2,3,4",
+ "max_steps": 0
+}
